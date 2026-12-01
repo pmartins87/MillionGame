@@ -18,3 +18,6 @@ Status: aprovado pelo proprietário em 30/11/2026. Repositório MillionGame é a
 - Leilão roguelite: gestão de recursos, disputa e sinergias; pesquisar concorrentes antes de prototipar.
 - Dominó roguelite: combinações e encadeamentos; pesquisar diferenciação.
 - Distribuição: demo gratuita, contato direcionado a YouTubers/streamers, trailer curto, Steam Next Fest quando elegível; avaliar resultados antes de investimento em anúncios.
+
+## D005 — Preservar mecânica durante validação G1
+30/11/2026. T001: 10.000 execuções, asserções aprovadas, políticas de pontuação e urgência superam aleatória; smoke test Chromium aprovado. Não há evidência humana para mudar regras, dificuldade, interface ou engine. Esperas forçadas merecem observação (hipótese de fricção). Alternativas: rebalancear imediatamente ou preservar baseline; recomenda-se preservar até feedback. Rever se jogadores relatarem frustração, baixa agência ou falta de vontade de repetir. Sem aprovação de produto comercial.
