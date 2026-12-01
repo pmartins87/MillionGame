@@ -1,5 +1,5 @@
 # Registro de decisões e ideias
-Atualizado: 30/11/2026.
+Atualizado: 01/12/2026.
 
 ## D001 — Conceito experimental: Projeto Pista
 Status: provisório. Priorizar jogo fictício de sequenciamento aéreo em turnos, com combos de rotas, prazos e restrição abstrata de aeronaves. Não simula procedimentos reais. Diferenciação hipotética de Mini Airways (tempo real). Alternativas: leilões estratégicos e dominó roguelite. Nenhuma descartada definitivamente. Critério de revisão: falha de G1/G2 ou evidência superior de outro conceito. Mecânica antes de gráficos.
@@ -21,3 +21,6 @@ Status: aprovado pelo proprietário em 30/11/2026. Repositório MillionGame é a
 
 ## D005 — Preservar mecânica durante validação G1
 30/11/2026. T001: 10.000 execuções, asserções aprovadas, políticas de pontuação e urgência superam aleatória; smoke test Chromium aprovado. Não há evidência humana para mudar regras, dificuldade, interface ou engine. Esperas forçadas merecem observação (hipótese de fricção). Alternativas: rebalancear imediatamente ou preservar baseline; recomenda-se preservar até feedback. Rever se jogadores relatarem frustração, baixa agência ou falta de vontade de repetir. Sem aprovação de produto comercial.
+
+## D006 — Separar falha de acesso de avaliação da mecânica
+01/12/2026. PT001 reportou impossibilidade de jogar. Notas 5/10 e intenção indeterminada não são observações de jogabilidade. Preservar resposta bruta, excluir de métricas de diversão e manter G1 pendente. Priorizar acesso/execução; não rebalancear nem pivotar. Alternativas: baixar HTML canônico e abrir em navegador desktop; hospedagem HTTPS futura mediante autorização do proprietário; diagnosticar sintoma se persistir. Causa desconhecida. Reavaliar após uma interação confirmada e três partidas humanas válidas (PT002).
