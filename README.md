@@ -11,10 +11,10 @@ Projeto independente de desenvolvimento comercial de jogos para PC/Steam, assist
 6. Abra [prototypes/pista/v0.1/index.html](prototypes/pista/v0.1/index.html) localmente em um navegador.
 
 ## Estado em 30/11/2026
-Fase 1: validação de mecânica. Projeto Pista é o primeiro conceito experimental, não um produto aprovado. Protótipo HTML/JS sem dependências. Não há validação humana, receita, página Steam ou orçamento comercial aprovado. Nenhum compromisso financeiro.
+Fase 1: validação de mecânica. Projeto Pista é o primeiro conceito experimental, não um produto aprovado. Protótipo HTML/JS sem dependências. T001: 10.000 execuções automatizadas e smoke test Chromium em três viewports aprovados; testes e resultados em [tests/](tests/). Não há validação humana, receita, página Steam ou orçamento comercial aprovado. Nenhum compromisso financeiro.
 
 ## Próxima ação
-Executar três partidas do protótipo, registrar feedback e decidir se há evidência para uma rodada de melhorias ou testes externos. Não iniciar produção final antes dos gates.
+Executar três partidas humanas do protótipo, registrar feedback e decidir se há evidência para uma rodada de melhorias ou testes externos. Não iniciar produção final antes dos gates.
 
 ## Fonte de verdade
 O GitHub é o registro canônico de código, decisões, experimentos, pesquisa e planejamento. Chats não são necessários para a retomada. A documentação deve acompanhar alterações de código. Não registrar segredos, credenciais, dados pessoais ou materiais sem direito de uso. Repositório público na inicialização; recomenda-se privacidade durante desenvolvimento, decisão pendente do proprietário.
