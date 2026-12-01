@@ -1,5 +1,5 @@
 # Roadmap vivo — v0.1
-Atualizado: 30/11/2026. Estado: hipótese, não produto aprovado.
+Atualizado: 01/12/2026. Estado: hipótese, não produto aprovado.
 
 Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internacional, com desenvolvimento assistido por IA. Preço hipotético US$ 9,99; orçamento de validação inicial R$ 0; sem compromisso financeiro.
 
@@ -14,13 +14,15 @@ Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internaciona
 | 6 — Lançamento | Pendente | Build, QA, página, distribuição, acompanhamento de vendas, devoluções e feedback. |
 
 ## Próxima ação concreta
-T001 concluído: testes de lógica reproduzíveis e smoke test Chromium em três viewports aprovados; ver PLAYTESTS e tests/. Próximo passo bloqueante: fazer três partidas humanas do Pista v0.1 e registrar em PLAYTESTS. Observar esperas forçadas, clareza, decisões e vontade de repetir; só então decidir ajustes e teste externo.
+T001 concluído: testes de lógica reproduzíveis e smoke test Chromium em três viewports aprovados; ver PLAYTESTS e tests/. PT001 (01/12): proprietário não conseguiu jogar; notas inválidas para avaliar mecânica. Próximo passo bloqueante: confirmar acesso ao arquivo canônico em navegador real, uma ação funcional e, depois, três partidas humanas do Pista v0.1 (PT002). Ver [instruções de execução](prototypes/pista/v0.1/README.md). Observar esperas forçadas, clareza, decisões e vontade de repetir; só então decidir ajustes e teste externo.
 
 ## Bloqueios
-Sem feedback humano. Smoke test Chromium concluído, mas file:// bloqueado no ambiente (HTML carregado diretamente); teste em dispositivo real pendente. Teste Node anterior não reproduzível exatamente; nova bateria independente versionada e aprovada. Não há prova de demanda, preço final, motor final, orçamento de produção, nome comercial ou página Steam. Repositório público; mudança de visibilidade cabe ao proprietário.
+PT001: falha de acesso/execução de causa ainda desconhecida; nenhum feedback válido de jogabilidade. Smoke test Chromium concluído, mas file:// bloqueado no ambiente (HTML carregado diretamente); teste em dispositivo real pendente. Teste Node anterior não reproduzível exatamente; nova bateria independente versionada e aprovada. Não há prova de demanda, preço final, motor final, orçamento de produção, nome comercial ou página Steam. Repositório público; mudança de visibilidade cabe ao proprietário.
 
 ## Backlog
 - [x] Versionar bateria automatizada com sementes fixas, casos de borda e smoke test de navegador (T001).
+- [x] Registrar PT001 bruto e classificação de validade, sem confundir acesso com diversão.
+- [ ] Confirmar abertura e interação em navegador real; se falhar, obter sintoma/ambiente e resolver distribuição.
 - Registrar feedback por versão, sem induzir respostas.
 - Comparar conceitos alternativos caso G1/G2 não passe.
 - Investigar licenças, localização, acessibilidade e requisitos Steam no gate pertinente.
