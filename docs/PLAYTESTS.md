@@ -30,3 +30,12 @@ Estratégias simples superam aleatoriedade; diferença de 27,5 pontos percentuai
 Browser: Chromium 144.0.7559.96 via Playwright, três viewports (1366×768, 390×844, 320×640). Interações iniciais, pontuação, repetição da fila, derrota por ociosidade, desabilitação pós-término e reinício aprovados; zero pageerrors e sem overflow horizontal inicial. Arquivo local file:// bloqueado pelo ambiente; teste carregou HTML integral via set_content, não instalação/navegação local real nem dispositivo físico. Executar `python tests/browser-v01.py` com Python, Playwright e Chromium em /usr/bin/chromium (ajustar caminho se necessário). Sem cobertura visual completa ou de todos os navegadores.
 
 **Gate G1 ainda pendente:** zero partidas humanas. Próxima ação: três partidas humanas, registrar observações. Sem alteração de mecânica ou engine. 
+
+## 01/12/2026 — Playtest 001 (PT001): acesso bloqueado
+Versão: Pista v0.1, blob 8f732cd51d76c883d2e1584bba7dc6934ada430d. Participante: proprietário; tentativa de abertura do protótipo entregue pelo chat. Ambiente, navegador, sintoma exato e ponto de falha não confirmados.
+
+**Resposta bruta:** clareza 5/10; diversão 5/10; profundidade 5/10; vontade de repetir: “Não sei”; observação literal: “Não funcionou, não consegui jogar”.
+
+**Classificação:** falha de acesso/execução reportada; zero partidas humanas concluídas/confirmadas. Notas preservadas como resposta bruta, mas não utilizáveis como avaliação da mecânica. Não se sabe se são valores padrão do formulário. Não computar nas médias, no denominador de playtests válidos nem nos gates G1/G2. Registrar uma tentativa de acesso malsucedida. Causa não estabelecida: entrega do arquivo, abertura em visualizador sem JavaScript, navegador ou outro defeito são hipóteses, não diagnóstico.
+
+**Ação:** preservar v0.1; disponibilizar instruções de execução a partir do arquivo canônico do GitHub, testar abertura em navegador real (preferencialmente PC) e confirmar uma ação de jogo. Se falhar, coletar sintoma exato (link não abre, download falha, tela estática, botão sem resposta ou erro) e ambiente. Considerar hospedagem HTTPS de playtest mediante autorização de publicação. Repetir três partidas e registrar como PT002, sem alterar registro PT001. G1 bloqueado por acesso, não reprovado por diversão.
