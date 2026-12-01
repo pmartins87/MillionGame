@@ -1,0 +1,20 @@
+# Million Game
+
+Projeto independente de desenvolvimento comercial de jogos para PC/Steam, assistido por IA. Nome do repositório não implica nome comercial definitivo nem promessa de faturamento.
+
+## Comece aqui
+1. Leia [AGENTS.md](AGENTS.md) — regras obrigatórias de continuidade.
+2. Leia [ROADMAP.md](ROADMAP.md) — estado, gates e próximos passos.
+3. Leia [docs/DECISIONS.md](docs/DECISIONS.md) — decisões e hipóteses.
+4. Consulte [docs/PLAYTESTS.md](docs/PLAYTESTS.md) — evidências e testes.
+5. Consulte [docs/MARKET.md](docs/MARKET.md) — pesquisa e referências.
+6. Abra [prototypes/pista/v0.1/index.html](prototypes/pista/v0.1/index.html) localmente em um navegador.
+
+## Estado em 30/11/2026
+Fase 1: validação de mecânica. Projeto Pista é o primeiro conceito experimental, não um produto aprovado. Protótipo HTML/JS sem dependências. Não há validação humana, receita, página Steam ou orçamento comercial aprovado. Nenhum compromisso financeiro.
+
+## Próxima ação
+Executar três partidas do protótipo, registrar feedback e decidir se há evidência para uma rodada de melhorias ou testes externos. Não iniciar produção final antes dos gates.
+
+## Fonte de verdade
+O GitHub é o registro canônico de código, decisões, experimentos, pesquisa e planejamento. Chats não são necessários para a retomada. A documentação deve acompanhar alterações de código. Não registrar segredos, credenciais, dados pessoais ou materiais sem direito de uso. Repositório público na inicialização; recomenda-se privacidade durante desenvolvimento, decisão pendente do proprietário.
