@@ -13,3 +13,20 @@ Abrir HTML localmente. Jogar três partidas, usando uma fila nova e repetição 
 
 ## Modelo de entrada
 Data | versão/commit | ambiente | método | tamanho amostral | resultado bruto | interpretação | limitações | decisão/ação.
+
+## 30/11/2026 — ciclo técnico reproduzível T001
+Protótipo preservado: blob 8f732cd51d76c883d2e1584bba7dc6934ada430d, confirmado por git hash-object no arquivo local. Node 22.16.0. Executar na raiz: `node tests/pista-v01.cjs`. Cinco políticas, sementes 1–1000, duas execuções por política/semente: 10.000 partidas, 5.000 pares distintos. Todas as asserções passaram (ações inválidas sem mutação, bloqueio, pontuação, combo, reputação, prazo, término e determinismo do resultado). Dados completos: [JSON](../tests/results/2026-11-30-v01.json).
+
+| Política | Vitórias/1000 | Pontos médios | Reputação média | Esperas forçadas médias |
+|---|---:|---:|---:|---:|
+| Ociosa | 0 | 0 | 0 | 0 |
+| Prazo | 450 | 160,354 | 3,668 | 1,430 |
+| Pontos imediatos/combos | 635 | 172,862 | 2,128 | 2,234 |
+| Urgência e pontos | 627 | 170,828 | 2,937 | 1,907 |
+| Aleatória entre ações legais | 360 | 152,966 | 2,419 | 1,757 |
+
+Estratégias simples superam aleatoriedade; diferença de 27,5 pontos percentuais entre política greedy e aleatória neste conjunto. Esperas forçadas (~1,4–2,2 por partida não ociosa) podem comprometer agência; investigar com jogadores antes de alterar. A política ociosa foi controle negativo. Não é reprodução exata dos 795 resultados históricos: método antigo indisponível. Não se estima diversão nem dificuldade humana. Sementes consecutivas e políticas heurísticas não cobrem todos os estados; sem análise ótima ou teste de demanda.
+
+Browser: Chromium 144.0.7559.96 via Playwright, três viewports (1366×768, 390×844, 320×640). Interações iniciais, pontuação, repetição da fila, derrota por ociosidade, desabilitação pós-término e reinício aprovados; zero pageerrors e sem overflow horizontal inicial. Arquivo local file:// bloqueado pelo ambiente; teste carregou HTML integral via set_content, não instalação/navegação local real nem dispositivo físico. Executar `python tests/browser-v01.py` com Python, Playwright e Chromium em /usr/bin/chromium (ajustar caminho se necessário). Sem cobertura visual completa ou de todos os navegadores.
+
+**Gate G1 ainda pendente:** zero partidas humanas. Próxima ação: três partidas humanas, registrar observações. Sem alteração de mecânica ou engine. 
