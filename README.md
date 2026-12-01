@@ -11,7 +11,7 @@ Projeto independente de desenvolvimento comercial de jogos para PC/Steam, assist
 6. Abra [prototypes/pista/v0.1/index.html](prototypes/pista/v0.1/index.html) localmente em um navegador.
 
 ## Estado em 01/12/2026
-Fase 1: validação de mecânica. Projeto Pista é o primeiro conceito experimental, não um produto aprovado. Protótipo HTML/JS sem dependências. T001: 10.000 execuções automatizadas e smoke test Chromium em três viewports aprovados; testes e resultados em [tests/](tests/). PT001: tentativa de acesso falhou; nenhuma avaliação de jogabilidade válida. Não há validação humana, receita, página Steam ou orçamento comercial aprovado. Nenhum compromisso financeiro.
+Fase 1: validação de mecânica. Projeto Pista é o primeiro conceito experimental, não um produto aprovado. Protótipo HTML/JS sem dependências. T001: 10.000 execuções automatizadas e smoke test Chromium em três viewports aprovados; testes e resultados em [tests/](tests/). PT001: interface visível, botões inoperantes; hipótese de JavaScript bloqueado reproduzida em ambiente simulado, ainda não confirmada no dispositivo; nenhuma avaliação de jogabilidade válida. Não há validação humana, receita, página Steam ou orçamento comercial aprovado. Nenhum compromisso financeiro.
 
 ## Próxima ação
 Confirmar abertura e interação do protótipo em navegador real (ver [instruções](prototypes/pista/v0.1/README.md)); repetir três partidas humanas como PT002, registrar feedback e decidir se há evidência para uma rodada de melhorias ou testes externos. Não iniciar produção final antes dos gates.
