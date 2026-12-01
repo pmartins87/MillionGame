@@ -1,0 +1,21 @@
+# Pesquisa de mercado — exploratória
+Data: 30/11/2026. Referências reunidas na pesquisa inicial; verificar novamente antes de decisões financeiras ou afirmações públicas. Exemplos de sucesso sofrem viés de sobrevivência.
+
+## Origem
+Caso Slotbound: relato de desenvolvedor independente de faturamento elevado na primeira semana, demo gratuita e crescimento de wishlists associado à divulgação orgânica e criadores de conteúdo. Números relatados (não auditados): ~US$ 1,33 milhão bruto; >200 mil cópias em seis dias; ~100 mil wishlists pré-lançamento; preço EUA US$ 9,99. Não atribuir causalidade ou probabilidade de sucesso a um único caso.
+Referência: https://labs.invenglobal.com/articles/29038/slotbound-sells-200000-copies-created-solo-by-first-time-developer
+Steam: https://store.steampowered.com/app/4459590/Slotbound/
+Vídeo citado na pesquisa inicial: https://www.youtube.com/watch?v=6xzmDZ56pDE (verificar antes de uso).
+
+## Conceitos e concorrência
+- Mini Airways, tráfego aéreo em tempo real: https://store.steampowered.com/app/2289650/Mini_Airways/
+- Myriad Auction: https://store.steampowered.com/app/5282040/Myriad_Auction/
+- Referências de dominó/dados: https://store.steampowered.com/app/4999210/ e https://store.steampowered.com/app/4528060/ (nomes e metadados a confirmar).
+- Outras referências exploratórias: Balatro, CloverPit, Dice A Million, Slots & Daggers, Combolands. Preços e métricas variáveis; verificar.
+
+## Distribuição e requisitos Steam
+- https://partner.steamgames.com/doc/marketing/wishlist
+- https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest
+- https://partner.steamgames.com/doc/gettingstarted/appfee
+- https://partner.steamgames.com/doc/gettingstarted/contentsurvey
+Hipótese: demo, trailer e divulgação direcionada a criadores; medir wishlists, conversões, origem quando disponível e custo de aquisição. Não inferir canal causal sem dados. Taxa Steam Direct de referência US$ 100, verificar antes de pagar. Registrar origem/licença de assets e uso de IA, conferir regras vigentes.
