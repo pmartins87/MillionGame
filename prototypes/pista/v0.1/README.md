@@ -15,3 +15,6 @@ Anote dispositivo, navegador, método de abertura, etapa de falha e mensagem de 
 Alternativa em PC com Python instalado: na pasta deste protótipo executar `python -m http.server 8000 --bind 127.0.0.1` (ou `py -m http.server 8000 --bind 127.0.0.1` no Windows) e abrir http://127.0.0.1:8000/ no navegador. Ctrl+C encerra o servidor. Não expor a rede.
 
 PT001 falhou antes de jogar; causa ainda não identificada. Nenhuma hospedagem pública nova foi habilitada. Não alterar a mecânica por essa ocorrência.
+
+## Botões visíveis sem resposta (PT001)
+Se turno/pontos estiverem vazios e nenhuma aeronave aparecer, scripts provavelmente não foram executados. Se turno e fila estiverem preenchidos, JavaScript iniciou; informar se alguma aeronave, avançar ou reiniciar responde. Evite prévia HTML dentro de aplicativos. Usar PC com navegador real é o caminho imediato. Para futuros playtests no celular, recomenda-se publicar apenas o artefato em branch dedicada de GitHub Pages, mediante autorização, e confirmar URL HTTPS e interação real antes de divulgar. Não habilitado nesta etapa. Documentação oficial: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
