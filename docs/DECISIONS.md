@@ -24,3 +24,6 @@ Status: aprovado pelo proprietário em 30/11/2026. Repositório MillionGame é a
 
 ## D006 — Separar falha de acesso de avaliação da mecânica
 01/12/2026. PT001 reportou impossibilidade de jogar. Notas 5/10 e intenção indeterminada não são observações de jogabilidade. Preservar resposta bruta, excluir de métricas de diversão e manter G1 pendente. Priorizar acesso/execução; não rebalancear nem pivotar. Alternativas: baixar HTML canônico e abrir em navegador desktop; hospedagem HTTPS futura mediante autorização do proprietário; diagnosticar sintoma se persistir. Causa desconhecida. Reavaliar após uma interação confirmada e três partidas humanas válidas (PT002).
+
+### D006 — complemento técnico
+01/12/2026: toque funciona com JS habilitado e interface estática reproduzida sem JS. Preservar código. Recomenda-se resolver o canal de entrega, preferencialmente GitHub Pages com somente artefato de playtest publicado (branch dedicada), não publicar documentação interna como site. Publicação depende de autorização; nenhuma configuração alterada. Ver PLAYTESTS e guia de execução. Se indicadores estavam preenchidos, hipótese de JS desabilitado perde força; investigar ambiente real.
