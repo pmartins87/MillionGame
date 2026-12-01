@@ -14,13 +14,13 @@ Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internaciona
 | 6 — Lançamento | Pendente | Build, QA, página, distribuição, acompanhamento de vendas, devoluções e feedback. |
 
 ## Próxima ação concreta
-Rodar protótipo Pista v0.1 localmente em navegador desktop/mobile. Confirmar renderização e interações. Fazer três partidas humanas e registrar em PLAYTESTS. Só então decidir ajustes de mecânica e teste externo.
+T001 concluído: testes de lógica reproduzíveis e smoke test Chromium em três viewports aprovados; ver PLAYTESTS e tests/. Próximo passo bloqueante: fazer três partidas humanas do Pista v0.1 e registrar em PLAYTESTS. Observar esperas forçadas, clareza, decisões e vontade de repetir; só então decidir ajustes e teste externo.
 
 ## Bloqueios
-Sem feedback humano ou validação de navegador; teste Node relatado anteriormente ainda não reproduzido nesta migração. Não há prova de demanda, preço final, motor final, orçamento de produção, nome comercial ou página Steam. Repositório público; mudança de visibilidade cabe ao proprietário.
+Sem feedback humano. Smoke test Chromium concluído, mas file:// bloqueado no ambiente (HTML carregado diretamente); teste em dispositivo real pendente. Teste Node anterior não reproduzível exatamente; nova bateria independente versionada e aprovada. Não há prova de demanda, preço final, motor final, orçamento de produção, nome comercial ou página Steam. Repositório público; mudança de visibilidade cabe ao proprietário.
 
 ## Backlog
-- Tornar testes automatizados reproduzíveis e versionados; fixar sementes e casos de borda.
+- [x] Versionar bateria automatizada com sementes fixas, casos de borda e smoke test de navegador (T001).
 - Registrar feedback por versão, sem induzir respostas.
 - Comparar conceitos alternativos caso G1/G2 não passe.
 - Investigar licenças, localização, acessibilidade e requisitos Steam no gate pertinente.
