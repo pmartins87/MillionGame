@@ -1,0 +1,26 @@
+# Roadmap vivo — v0.1
+Atualizado: 30/11/2026. Estado: hipótese, não produto aprovado.
+
+Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internacional, com desenvolvimento assistido por IA. Preço hipotético US$ 9,99; orçamento de validação inicial R$ 0; sem compromisso financeiro.
+
+| Fase | Estado | Entrega e gate |
+|---|---|---|
+| 0 — Pesquisa inicial | Concluída provisoriamente | Pesquisa exploratória, não validação de demanda; ver MARKET. |
+| 1 / G1 — Conceito | Em andamento | Três partidas do protótipo; observar clareza, decisões, frustração e vontade de repetir. Uma rodada de ajuste se necessária. Avançar só com interesse real. |
+| 2 / G2 — Teste externo | Pendente | 12–20 jogadores de estratégia sem instrução oral; 70% entendem em até 2 min, 50% reiniciam voluntariamente, diversão mediana ≥7/10. Metas internas exploratórias. Medir desistências. Até duas iterações de melhorias se falhar; depois reavaliar conceito. |
+| 3 / G3 — Vertical slice | Pendente | Progressão de 15–30 min, upgrades, identidade visual provisória, som, build distribuível; testar com novos jogadores. Decidir tecnologia final após G1/G2; Godot é candidato. |
+| 4 / G4 — Validação comercial | Pendente | Steam, demo, trailer, criadores de conteúdo, wishlists, conversões. Definir orçamento e metas com evidência de aquisição antes de abertura da página. Verificar taxa Steam Direct e regras de IA. Não autorizar produção completa apenas com wishlists. |
+| 5 / G5 — Produção | Pendente | Evidência de interesse, viabilidade e orçamento aprovado; testes, balanceamento, acessibilidade, localização, revisão de licenças e IA. |
+| 6 — Lançamento | Pendente | Build, QA, página, distribuição, acompanhamento de vendas, devoluções e feedback. |
+
+## Próxima ação concreta
+Rodar protótipo Pista v0.1 localmente em navegador desktop/mobile. Confirmar renderização e interações. Fazer três partidas humanas e registrar em PLAYTESTS. Só então decidir ajustes de mecânica e teste externo.
+
+## Bloqueios
+Sem feedback humano ou validação de navegador; teste Node relatado anteriormente ainda não reproduzido nesta migração. Não há prova de demanda, preço final, motor final, orçamento de produção, nome comercial ou página Steam. Repositório público; mudança de visibilidade cabe ao proprietário.
+
+## Backlog
+- Tornar testes automatizados reproduzíveis e versionados; fixar sementes e casos de borda.
+- Registrar feedback por versão, sem induzir respostas.
+- Comparar conceitos alternativos caso G1/G2 não passe.
+- Investigar licenças, localização, acessibilidade e requisitos Steam no gate pertinente.
