@@ -1,0 +1,64 @@
+{
+  "prototypeBlob": "8f732cd51d76c883d2e1584bba7dc6934ada430d",
+  "node": "22.16.0",
+  "seeds": 1000,
+  "executions": 10000,
+  "results": {
+    "idle": {
+      "wins": 0,
+      "meanScore": 0,
+      "meanRep": 0,
+      "meanWaits": 5.999,
+      "meanForced": 0
+    },
+    "deadline": {
+      "wins": 450,
+      "meanScore": 160.354,
+      "meanRep": 3.668,
+      "meanWaits": 1.43,
+      "meanForced": 1.43
+    },
+    "greedy": {
+      "wins": 635,
+      "meanScore": 172.862,
+      "meanRep": 2.128,
+      "meanWaits": 2.234,
+      "meanForced": 2.234
+    },
+    "balanced": {
+      "wins": 627,
+      "meanScore": 170.828,
+      "meanRep": 2.937,
+      "meanWaits": 1.907,
+      "meanForced": 1.907
+    },
+    "random": {
+      "wins": 360,
+      "meanScore": 152.966,
+      "meanRep": 2.419,
+      "meanWaits": 1.757,
+      "meanForced": 1.757
+    }
+  },
+  "browser": {
+    "chromium": "144.0.7559.96",
+    "method": "set_content (file:// blocked by environment)",
+    "results": [
+      {
+        "viewport": "1366x768",
+        "status": "pass",
+        "js_errors": 0
+      },
+      {
+        "viewport": "390x844",
+        "status": "pass",
+        "js_errors": 0
+      },
+      {
+        "viewport": "320x640",
+        "status": "pass",
+        "js_errors": 0
+      }
+    ]
+  }
+}
