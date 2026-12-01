@@ -17,12 +17,12 @@ Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internaciona
 T001 concluído: testes de lógica reproduzíveis e smoke test Chromium em três viewports aprovados; ver PLAYTESTS e tests/. PT001 (01/12): proprietário não conseguiu jogar; notas inválidas para avaliar mecânica. Próximo passo bloqueante: confirmar acesso ao arquivo canônico em navegador real, uma ação funcional e, depois, três partidas humanas do Pista v0.1 (PT002). Ver [instruções de execução](prototypes/pista/v0.1/README.md). Observar esperas forçadas, clareza, decisões e vontade de repetir; só então decidir ajustes e teste externo.
 
 ## Bloqueios
-PT001: falha de acesso/execução de causa ainda desconhecida; nenhum feedback válido de jogabilidade. Smoke test Chromium concluído, mas file:// bloqueado no ambiente (HTML carregado diretamente); teste em dispositivo real pendente. Teste Node anterior não reproduzível exatamente; nova bateria independente versionada e aprovada. Não há prova de demanda, preço final, motor final, orçamento de produção, nome comercial ou página Steam. Repositório público; mudança de visibilidade cabe ao proprietário.
+PT001: interface visível, botões inoperantes; comportamento semelhante reproduzido com JavaScript desabilitado (hipótese principal, causa não confirmada); nenhum feedback válido de jogabilidade. Smoke test Chromium concluído, mas file:// bloqueado no ambiente (HTML carregado diretamente); teste em dispositivo real pendente. Teste Node anterior não reproduzível exatamente; nova bateria independente versionada e aprovada. Não há prova de demanda, preço final, motor final, orçamento de produção, nome comercial ou página Steam. Repositório público; mudança de visibilidade cabe ao proprietário.
 
 ## Backlog
 - [x] Versionar bateria automatizada com sementes fixas, casos de borda e smoke test de navegador (T001).
 - [x] Registrar PT001 bruto e classificação de validade, sem confundir acesso com diversão.
-- [ ] Confirmar abertura e interação em navegador real; se falhar, obter sintoma/ambiente e resolver distribuição.
+- [ ] Confirmar abertura e interação em navegador real; sintoma PT001 obtido e hipótese reproduzida. Testar navegador desktop ou obter autorização para hospedagem HTTPS isolada; confirmar no dispositivo do jogador.
 - Registrar feedback por versão, sem induzir respostas.
 - Comparar conceitos alternativos caso G1/G2 não passe.
 - Investigar licenças, localização, acessibilidade e requisitos Steam no gate pertinente.
