@@ -14,17 +14,18 @@ Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internaciona
 | 6 — Lançamento | Pendente | Build, QA, página, distribuição, acompanhamento de vendas, devoluções e feedback. |
 
 ## Próxima ação concreta
-T001 concluído: testes de lógica reproduzíveis e smoke test Chromium em três viewports aprovados; ver PLAYTESTS e tests/. PT001 (01/12): proprietário não conseguiu jogar; notas inválidas para avaliar mecânica. Publicação autorizada em 01/12: branch gh-pages preparada com artefato idêntico. Próximo passo bloqueante: proprietário ativar Pages na interface, validar URL HTTPS e interação em navegador real, depois três partidas humanas (PT002). Ver [DEPLOYMENT.md](docs/DEPLOYMENT.md). Ver [instruções de execução](prototypes/pista/v0.1/README.md). Observar esperas forçadas, clareza, decisões e vontade de repetir; só então decidir ajustes e teste externo.
+T001 concluído: testes de lógica reproduzíveis e smoke test Chromium em três viewports aprovados; ver PLAYTESTS e tests/. PT001 (01/12): proprietário não conseguiu jogar; notas inválidas para avaliar mecânica. Publicação autorizada em 01/12: branch gh-pages preparada com artefato idêntico. Ativação confirmada pela captura do proprietário. Próximo passo: confirmar abertura e interação do endereço publicado em navegador real; registrar HTTP/identidade do HTML e smoke test HTTPS em ambiente com acesso externo; depois três partidas humanas (PT002). Ver [DEPLOYMENT.md](docs/DEPLOYMENT.md). Ver [instruções de execução](prototypes/pista/v0.1/README.md). Observar esperas forçadas, clareza, decisões e vontade de repetir; só então decidir ajustes e teste externo.
 
 ## Bloqueios
-Configuração Pages indisponível na integração; URL prevista ainda não acessível pela verificação realizada, HTTP e interação não validados.
+Pages publicado conforme interface do GitHub fornecida pelo proprietário. Verificação independente bloqueada: ferramenta web não acessa URL, curl não resolve host e Chromium retorna ERR_BLOCKED_BY_ADMINISTRATOR. Não é evidência de indisponibilidade pública. HTTP, bytes servidos e interação online ainda não verificados.
 PT001: interface visível, botões inoperantes; comportamento semelhante reproduzido com JavaScript desabilitado (hipótese principal, causa não confirmada); nenhum feedback válido de jogabilidade. Smoke test Chromium concluído, mas file:// bloqueado no ambiente (HTML carregado diretamente); teste em dispositivo real pendente. Teste Node anterior não reproduzível exatamente; nova bateria independente versionada e aprovada. Não há prova de demanda, preço final, motor final, orçamento de produção, nome comercial ou página Steam. Repositório público; mudança de visibilidade cabe ao proprietário.
 
 ## Backlog
 - [x] Versionar bateria automatizada com sementes fixas, casos de borda e smoke test de navegador (T001).
 - [x] Registrar PT001 bruto e classificação de validade, sem confundir acesso com diversão.
 - [x] Obter autorização e preparar branch gh-pages com artefato isolado.
-- [ ] Ativar Pages na interface do proprietário, executar smoke test HTTPS e confirmar interação no dispositivo do jogador.
+- [x] Ativar Pages na interface do proprietário (captura confirma publicação, gh-pages / root e HTTPS).
+- [ ] Executar smoke test HTTPS em ambiente com acesso externo e confirmar interação no dispositivo do jogador.
 - Registrar feedback por versão, sem induzir respostas.
 - Comparar conceitos alternativos caso G1/G2 não passe.
 - Investigar licenças, localização, acessibilidade e requisitos Steam no gate pertinente.
