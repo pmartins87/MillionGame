@@ -13,7 +13,10 @@ Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internaciona
 | 5 / G5 — Produção | Pendente | Evidência de interesse, viabilidade e orçamento aprovado; testes, balanceamento, acessibilidade, localização, revisão de licenças e IA. |
 | 6 — Lançamento | Pendente | Build, QA, página, distribuição, acompanhamento de vendas, devoluções e feedback. |
 
-## Próxima ação concreta (atual; substitui o próximo passo histórico abaixo)
+## Próxima ação concreta (atual)
+C002 A0 em desenvolvimento experimental na branch experiment/caravana ([código](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a0)). D009: direção experimental adotada, pesquisa exploratória e especificação A0 concluídas. 19 verificações de lógica/callbacks passaram; browser real e arte/áudio não validados, batalhas curtas. Prioridade: executar browser-a0.py em ambiente com acesso, inspecionar screenshots e animações, ajustar ritmo e introduzir escolhas de rota/equipamento e consequências persistentes dentro do escopo. Checklist G1b antes de PT003; não publicar A0 nem solicitar novo playtest prematuro. Pista histórico preservado; gates G2–G6 inalterados. Sem despesas.
+
+### Histórico C002 (proposta)
 PT002 confirmou acesso humano e trouxe rejeição qualitativa da experiência Pista. G1 não aprovado. Prioridade: aprovar ou revisar proposta [C002 — RPG tático roguelite](docs/concepts/C002-RPG-CARAVANA.md), pesquisar diferenciação e especificar recorte com checklist de experiência antes de implementar. Não investir em Pista nem substituir site enquanto decisão pendente. Manter metas G2 e fases comerciais; gate G1b proposto no C002. Validação HTTP/bytes e smoke test independente continuam pendentes, não impedem reconhecer interação humana confirmada. Sem novas despesas.
 
 ### Histórico da próxima ação anterior
@@ -31,7 +34,9 @@ PT001: interface visível, botões inoperantes; comportamento semelhante reprodu
 - [x] Confirmar interação humana pelo Pages (PT002).
 - [ ] Executar smoke test HTTPS independente em ambiente com acesso externo.
 - [x] Registrar rejeição qualitativa PT002 e propor C002.
-- [ ] Decidir direção C002 e especificação de experiência antes de programar.
+- [x] Direção C002 experimental, pesquisa e especificação A0.
+- [x] Motor e interface A0; testes de lógica/callbacks simulados.
+- [ ] QA em navegador real e revisão artística/sonora; ajustar ritmo e decisões; cumprir G1b antes de PT003.
 - Registrar feedback por versão, sem induzir respostas.
 - Comparar conceitos alternativos caso G1/G2 não passe.
 - Investigar licenças, localização, acessibilidade e requisitos Steam no gate pertinente.
