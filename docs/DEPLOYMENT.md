@@ -3,9 +3,9 @@
 ## Estado — 01/12/2026
 O proprietário autorizou explicitamente a publicação do protótipo Pista. Branch dedicada `gh-pages` criada no commit 1972d26802af4c89872d3b1cb57b5fbed995d78a; árvore 6e799d6daf049433f77815d9e6211775eab06dda criada do zero com somente index.html e .nojekyll. Blob do HTML: 8f732cd51d76c883d2e1584bba7dc6934ada430d, igual ao canônico em main. Não houve alteração da mecânica. A documentação continua em main. O histórico Git da branch deriva de main; isso não cria isolamento de acesso a um repositório público.
 
-**Bloqueio:** a integração disponível não expõe ações de configuração do GitHub Pages. A tentativa de abrir https://pmartins87.github.io/MillionGame/ não retornou página acessível; status HTTP não confirmado. Não declarar hospedagem ativa ou interação validada.
+**Estado atual:** captura de Settings > Pages enviada pelo proprietário confirma “Your site is live at https://pmartins87.github.io/MillionGame/”, Deploy from a branch, gh-pages / (root), workflow de publicação e Enforce HTTPS marcado. Ativação concluída. Comparação dos blobs main e gh-pages confirmou igualdade de conteúdo (8f732cd51d76c883d2e1584bba7dc6934ada430d). Validação independente do endpoint bloqueada: ferramenta web não acessa URL; curl retornou HTTP 000 e Could not resolve host; Chromium/Playwright retornou net::ERR_BLOCKED_BY_ADMINISTRATOR. Não foi possível conferir HTTP, bytes servidos nem botões online. Não interpretar a limitação do ambiente como falha pública do site. Próximo passo: proprietário abrir URL em navegador real e confirmar primeira interação; executar tests/browser-pages.py em ambiente com acesso à internet.
 
-## Ativação única pelo proprietário
+## Ativação única pelo proprietário (concluída; instruções preservadas)
 1. https://github.com/pmartins87/MillionGame/settings/pages
 2. Build and deployment > Source: Deploy from a branch.
 3. Branch: gh-pages; pasta: / (root). Save.
