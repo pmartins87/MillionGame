@@ -14,6 +14,9 @@ Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internaciona
 | 6 — Lançamento | Pendente | Build, QA, página, distribuição, acompanhamento de vendas, devoluções e feedback. |
 
 ## Próxima ação concreta (atual)
+D012 / DEP003: A2 QA real aprovado, screenshots revisados. Sessão exploratória PT003 liberada; artefato exato enviado para https://pmartins87.github.io/MillionGame/caravana/a2/ em gh-pages, raiz Pista preservada; HTTP ainda não confirmado pelo agente. Próximo: confirmar acesso, jogar uma expedição e registrar feedback humano (clareza, agência, diversão, detalhes, vontade espontânea de repetir). Não acrescentar conteúdo ou rebalancear antes de evidência. Gate G1b formal pendente (arte, áudio auditivo, recrutamento, variedade, duração). G2–G6 intactos.
+
+### Histórico A2
 C002 A2 implementado ([código](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a2), PR #1 rascunho, D011/T004). A1 QA real aprovado em desktop/mobile, screenshots revisados. A2: ajuste de dano 0,46->0,42, 39 verificações simuladas, 253/672 trajetórias vitoriosas, comando persistente, alcance/cronômetros, terreno e silhuetas refinadas, música original opcional. CI A2 run 46798930797 em andamento na última consulta (46798881919 cancelado por concorrência); etapa Node aprovada, navegador pendente; checar resultado, recuperar screenshots/artefato e revisar legibilidade/áudio. Se estável, priorizar sessão exploratória curta com proprietário, sem declarar G1b formal aprovado (recrutamento, variedade e duração alvo ainda pendentes). Evitar ciclos de polimento sem feedback humano. Não publicar sem evidência de qualidade e decisão registrada. Pista, A0, A1 e Pages preservados; gates comerciais inalterados.
 
 ### Histórico A1
@@ -46,7 +49,9 @@ PT001: interface visível, botões inoperantes; comportamento semelhante reprodu
 - [x] Preparar QA Chromium via workflow de PR e teste reproduzível.
 - [x] A1 QA real desktop/mobile e inspeção de capturas.
 - [x] A2 balanceamento conservador, legibilidade, arte procedural e música opcional; testes simulados.
-- [ ] Confirmar QA A2, revisar capturas e áudio, decidir liberação de sessão exploratória antes de G1b formal.
+- [x] Confirmar QA A2, revisar capturas, decidir sessão exploratória D012 (áudio auditivo pendente).
+- [x] Enviar A2 em caminho versionado separado no Pages (DEP003).
+- [ ] Confirmar acesso HTTP e interação do proprietário, registrar PT003; decidir próximo ajuste.
 - Registrar feedback por versão, sem induzir respostas.
 - Comparar conceitos alternativos caso G1/G2 não passe.
 - Investigar licenças, localização, acessibilidade e requisitos Steam no gate pertinente.
