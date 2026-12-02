@@ -14,6 +14,9 @@ Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internaciona
 | 6 — Lançamento | Pendente | Build, QA, página, distribuição, acompanhamento de vendas, devoluções e feedback. |
 
 ## Próxima ação concreta (atual)
+C002 A2 implementado ([código](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a2), PR #1 rascunho, D011/T004). A1 QA real aprovado em desktop/mobile, screenshots revisados. A2: ajuste de dano 0,46->0,42, 39 verificações simuladas, 253/672 trajetórias vitoriosas, comando persistente, alcance/cronômetros, terreno e silhuetas refinadas, música original opcional. CI A2 run 46798881919 em andamento na consulta inicial; checar resultado, recuperar screenshots/artefato e revisar legibilidade/áudio. Se estável, priorizar sessão exploratória curta com proprietário, sem declarar G1b formal aprovado (recrutamento, variedade e duração alvo ainda pendentes). Evitar ciclos de polimento sem feedback humano. Não publicar sem evidência de qualidade e decisão registrada. Pista, A0, A1 e Pages preservados; gates comerciais inalterados.
+
+### Histórico A1
 C002 A1 implementado na branch experiment/caravana ([código](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a1)), PR #1 rascunho, D010/T003. 35 verificações simuladas, 573 trajetórias, 58 vitórias. Rotas, cura parcial/tratamento, perdas permanentes, equipamento exclusivo, ritmo/feedback visual implementados. Gate G1b não aprovado: QA via Actions: Node aprovado; instalação do Chromium falhou em Ubuntu 26.04; runner fixado em 24.04, nova execução a confirmar; revisão visual e áudio, balanceamento, recrutamento e variedade ainda pendentes. Próxima ação: consultar workflow do PR #1, inspecionar evidências de desktop/mobile, corrigir falhas, ajustar dificuldade/legibilidade e avaliar checklist de experiência; priorizar feedback real antes de ampliar escopo. Pista e Pages preservados. G2–G6 inalterados. Nenhuma nova despesa contratada.
 
 ### Histórico A0
@@ -41,7 +44,9 @@ PT001: interface visível, botões inoperantes; comportamento semelhante reprodu
 - [x] Motor e interface A0; testes de lógica/callbacks simulados.
 - [x] A1: rotas, saúde persistente, escolhas de recompensa, ritmo e efeitos; testes simulados.
 - [x] Preparar QA Chromium via workflow de PR e teste reproduzível.
-- [ ] Obter resultado real do browser e revisar screenshots/áudio, balanceamento e checklist G1b antes de PT003.
+- [x] A1 QA real desktop/mobile e inspeção de capturas.
+- [x] A2 balanceamento conservador, legibilidade, arte procedural e música opcional; testes simulados.
+- [ ] Confirmar QA A2, revisar capturas e áudio, decidir liberação de sessão exploratória antes de G1b formal.
 - Registrar feedback por versão, sem induzir respostas.
 - Comparar conceitos alternativos caso G1/G2 não passe.
 - Investigar licenças, localização, acessibilidade e requisitos Steam no gate pertinente.
