@@ -30,3 +30,6 @@ Antes de código: aprovar direção e recorte; pesquisar concorrentes/diferencia
  
 ## Decisões pendentes
 Aprovação do conceito e recorte pelo proprietário; pesquisa de concorrentes; identidade visual; especificação de regras e testes; definição do motor do protótipo. Não substituir a publicação Pista antes da aprovação e validação de nova versão.
+
+## Continuidade — D009 / A0
+Direção aceita para experimento reversível a partir do pedido de continuidade; não aprovação comercial. [Implementação e testes](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a0), especificação C002-A0-SPEC.md na mesma branch. A0 parcial, sem QA real, não atingiu qualidade mínima G1b. Próximo: revisão visual/ritmo, escolhas e consequências, browser QA, só então PT003. Ver ROADMAP, D009 e T002 na main.
