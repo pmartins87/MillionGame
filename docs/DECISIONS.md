@@ -27,3 +27,6 @@ Status: aprovado pelo proprietário em 30/11/2026. Repositório MillionGame é a
 
 ### D006 — complemento técnico
 01/12/2026: toque funciona com JS habilitado e interface estática reproduzida sem JS. Preservar código. Recomenda-se resolver o canal de entrega, preferencialmente GitHub Pages com somente artefato de playtest publicado (branch dedicada), não publicar documentação interna como site. Publicação depende de autorização; nenhuma configuração alterada. Ver PLAYTESTS e guia de execução. Se indicadores estavam preenchidos, hipótese de JS desabilitado perde força; investigar ambiente real.
+
+## D007 — Hospedagem de playtests em branch dedicada
+01/12/2026. Proprietário autorizou expressamente publicação do protótipo no GitHub Pages. Branch gh-pages criada com árvore contendo somente index.html e .nojekyll; blob original preservado, main não mesclada. Configurar deploy a partir da raiz da branch, sem alterar visibilidade ou assumir custos. Integração sem operação Pages; ativação manual pendente. URL prevista não acessível na tentativa de verificação, status HTTP e interação não confirmados. Ver [DEPLOYMENT.md](DEPLOYMENT.md). Validar HTTPS e interação antes de PT002; não consumir rodada de ajuste de mecânica.
