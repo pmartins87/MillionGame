@@ -1,7 +1,7 @@
 {
-  "htmlBlob": "3998cd0aa07929d510018dfad0b4fff2670ae485",
+  "htmlBlob": "b072b1593193352bece9bb73322cb61a148f37e2",
   "engineBlob": "859d2fd19fe4841c178d20873b5c57d7d14dd462",
-  "method": "remote content verified equal; JS sandbox, simulated DOM/Canvas; not browser",
+  "method": "exact remote content; deterministic engine and simulated DOM/Canvas; not real browser",
   "tests": [
     "embedded engine",
     "syntax",
