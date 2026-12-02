@@ -33,3 +33,6 @@ Aprovação do conceito e recorte pelo proprietário; pesquisa de concorrentes; 
 
 ## Continuidade — D009 / A0
 Direção aceita para experimento reversível a partir do pedido de continuidade; não aprovação comercial. [Implementação e testes](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a0), especificação C002-A0-SPEC.md na mesma branch. A0 parcial, sem QA real, não atingiu qualidade mínima G1b. Próximo: revisão visual/ritmo, escolhas e consequências, browser QA, só então PT003. Ver ROADMAP, D009 e T002 na main.
+
+## Continuidade — D010 / A1
+[Implementação e testes A1](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a1) e C002-A1-SPEC.md na branch experimental. Rotas, saúde persistente, baixas permanentes, recompensa de tratamento e melhorias implementadas; apresentação refinada. T003 indica dificuldade elevada em trajetórias exploradas; sem teste humano. PR #1 rascunho com QA real preparado, não confirmado. A1 não liberado para PT003 nem publicação. Próxima ação conforme ROADMAP.
