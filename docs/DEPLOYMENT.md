@@ -1,0 +1,23 @@
+# Publicação de protótipos — GitHub Pages
+
+## Estado — 01/12/2026
+O proprietário autorizou explicitamente a publicação do protótipo Pista. Branch dedicada `gh-pages` criada no commit 1972d26802af4c89872d3b1cb57b5fbed995d78a; árvore 6e799d6daf049433f77815d9e6211775eab06dda criada do zero com somente index.html e .nojekyll. Blob do HTML: 8f732cd51d76c883d2e1584bba7dc6934ada430d, igual ao canônico em main. Não houve alteração da mecânica. A documentação continua em main. O histórico Git da branch deriva de main; isso não cria isolamento de acesso a um repositório público.
+
+**Bloqueio:** a integração disponível não expõe ações de configuração do GitHub Pages. A tentativa de abrir https://pmartins87.github.io/MillionGame/ não retornou página acessível; status HTTP não confirmado. Não declarar hospedagem ativa ou interação validada.
+
+## Ativação única pelo proprietário
+1. https://github.com/pmartins87/MillionGame/settings/pages
+2. Build and deployment > Source: Deploy from a branch.
+3. Branch: gh-pages; pasta: / (root). Save.
+4. Conferir resultado em https://github.com/pmartins87/MillionGame/actions e o endereço exibido em Pages. Usar HTTPS.
+Referência oficial: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+## Validação (obrigatória antes de PT002)
+- Acessar https://pmartins87.github.io/MillionGame/ e confirmar HTTP 200 e título Projeto Pista.
+- Confirmar identidade dos bytes servidos com o blob da versão publicada (git hash-object do HTML baixado; se diferenças, investigar).
+- Executar smoke test de navegação HTTPS: `python tests/browser-pages.py` (Python + Playwright + Chromium: `python -m pip install playwright`, `python -m playwright install chromium`).
+- Em Chrome/Edge/Safari real, confirmar 1/12, três aeronaves, clicar/tocar em aeronave disponível, verificar turno 2/12 e pontos positivos, repetir fila e reiniciar. Registrar navegador/dispositivo e resultado.
+- Registrar HTTP, versão/commit, interação automatizada e humana separadamente em PLAYTESTS. Só então PT002: três partidas humanas, sem alteração de mecânica.
+
+## Publicações futuras
+Manter código e documentação em main. Copiar apenas artefato aprovado para raiz de gh-pages (index.html e .nojekyll), com commit que cite versão/hash canônico. Nunca mesclar main diretamente em gh-pages. Conferir árvore, identidade do blob, implantação e validação HTTPS; registrar resultados em main. Se necessário, voltar ao artefato anterior com novo commit. Não mudar visibilidade, incluir dados pessoais/segredos ou habilitar custos sem autorização. A página é pública; não é lançamento comercial.
