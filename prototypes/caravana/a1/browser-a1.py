@@ -17,9 +17,9 @@ with sync_playwright() as p:
         page.on("pageerror",lambda e:errors.append(str(e)))
         page.set_content(html.decode("utf-8"),wait_until="load")
         page.wait_for_function("document.querySelector('#roster').children.length===3")
-        assert page.locator("#phase").inner_text()=="Acampamento"
-        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         page.screenshot(path=str(artifacts/f"camp-{w}.png"),full_page=True)
+        assert page.locator("#phase").text_content()=="Acampamento", page.locator("#phase").text_content()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         page.locator("#ruins").click()
         page.wait_for_function("document.querySelector('#stage').textContent.includes('Ruínas')")
         page.screenshot(path=str(artifacts/f"ruins-{w}.png"),full_page=True)
