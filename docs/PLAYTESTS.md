@@ -69,3 +69,9 @@ Runs 46796470003 e 46796506975 instalaram Chromium com Ubuntu 24.04, mas falhara
 
 ### T004 — última consulta CI
 Run 46798881919 cancelado por concorrência após novo commit documental. Run substituto [46798930797](https://github.com/pmartins87/MillionGame/actions/runs/46798930797) em execução, job 143180168474, etapa Node aprovada, instalação de dependências em andamento. Nenhuma aprovação de navegador A2 ainda. A1 permanece aprovada apenas nos cenários registrados.
+
+## T004 — QA real A2 concluído / DEP003
+A2 QA real aprovado: run 46798930797, job 143180168474, artefato 15565128027; Chromium 134.0.6998.35 desktop 1366×768 e mobile emulado 390×844, status pass e zero pageerrors nos dois. ZIP baixado, results.json conferido, git hash-object do HTML b072b1593193352bece9bb73322cb61a148f37e2. Capturas battle-1366 e camp-390 inspecionadas: terreno contínuo e silhuetas mais claras, arte ainda simples, mobile exige rolagem e sprites pequenos. Controles WebAudio testados, qualidade auditiva não avaliada. D012 libera sessão exploratória, não G1b formal. DEP003: commit gh-pages 206111d686f64d18b8e642fdec804fddc06f0aca, caravana/a2/index.html idêntico ao artefato testado, raiz Pista blob 8f732cd51d76c883d2e1584bba7dc6934ada430d preservada. URL https://pmartins87.github.io/MillionGame/caravana/a2/; tentativa web inacessível, deploy HTTP e interação no dispositivo ainda não confirmados. Sem lançamento comercial, sem merge.
+
+## PT003 — sessão exploratória A2 (aguardando participante)
+Jogar uma expedição, preferencialmente desktop, sem explicação externa. Registrar dispositivo, acesso, fase alcançada, compreensão inicial, decisões percebidas, diversão 0–10 (opcional), detalhes positivos/negativos, frustrações e vontade de repetir espontaneamente. Não forçar repetição. Não considerar gate G1b ou teste comercial concluído. Nenhum feedback humano registrado ainda.
