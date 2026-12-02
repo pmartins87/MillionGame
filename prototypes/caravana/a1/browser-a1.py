@@ -26,7 +26,9 @@ with sync_playwright() as p:
         page.locator("#road").click()
         page.wait_for_function("document.querySelector('#stage').textContent.includes('Estrada')")
         # Verify zero-volume is safe even when Web Audio is enabled.
-        page.locator("#volume").fill("0")
+        page.locator("#volume").focus()
+        page.locator("#volume").press("Home")
+        assert page.locator("#volume").input_value()=="0"
         page.locator("#sound").click()
         page.locator("#oil").click()
         canvas=page.locator("#arena")
