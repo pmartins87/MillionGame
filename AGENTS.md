@@ -3,7 +3,7 @@
 Aplicável a humanos e agentes de IA. O GitHub é a fonte de verdade; não depender de memória, chat ou arquivos locais não versionados.
 
 ## Antes de trabalhar
-- Ler README, ROADMAP, DECISIONS e PLAYTESTS completos, além de MARKET e arquivos relevantes à tarefa. Verificar branch, commits recentes, issues/PRs relevantes e estado do código.
+- Ler README, ROADMAP, DECISIONS e PLAYTESTS completos, além de MARKET, DEPLOYMENT (para publicação/testes web) e arquivos relevantes à tarefa. Verificar branch, commits recentes, issues/PRs relevantes e estado do código.
 - Identificar fase, gate, tarefa prioritária, hipóteses e restrições. Se houver divergência entre documentação e código, investigar e registrar antes de agir.
 - Não interpretar perguntas ou sugestões como autorização para pivotar. Comparar alternativas, defender a recomendação baseada em evidência; mudanças estratégicas exigem evidência nova, erro identificado ou instrução explícita.
 - Preservar experimentos e código válidos, inclusive conceitos descartados, com justificativa. Não promover hipótese a fato.
