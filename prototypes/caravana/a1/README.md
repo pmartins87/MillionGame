@@ -7,7 +7,9 @@ Preserva A0; ainda não liberado para PT003 ou Pages. Motor HTML/Canvas, WebAudi
 - Simulação determinística 0,1s, velocidade de apresentação 0,62x, óleo 12s, fogo 4s; HP inimigo multiplicado por 1,65; dano base aliado 0,82x, inimigo 0,46x, antes de upgrades. Limite 90s simulação. Uma ordem adjacente por batalha.
 - Movimento de pernas, investida, flash de impacto, partículas, detalhes de terreno, trilha de progresso. Botões de personagens preservam identidade durante atualizações.
 ## QA
-`node test.cjs` (sem dependências): 34 verificações, incluindo engine embutido, regras, simulações de rotas e callbacks DOM/Canvas simulados. 573 trajetórias terminais, 696 execuções de batalha, 58 vitórias; não são amostra aleatória, taxa de vitória humana ou prova de diversão. Resultados em results.json.
+`node test.cjs` (sem dependências): 35 verificações, incluindo engine embutido, regras, simulações de rotas e callbacks DOM/Canvas simulados. 573 trajetórias terminais, 696 execuções de batalha, 58 vitórias; não são amostra aleatória, taxa de vitória humana ou prova de diversão. Resultados em results.json.
 `python browser-a1.py` (pip install playwright; python -m playwright install chromium): QA real, screenshots e relatório. Não afirmar sucesso sem execução. A0/A1 não publicados na raiz do Pages. 
 ## Pendências
 Batalhas mais longas, mas balanceamento ainda severo (58/573 caminhos testados vencem), pouca variedade, falta recrutamento, música, narrativa e revisão visual/sonora real. A1 não atinge G1b. Testar browser, revisar imagens e som, melhorar dificuldade/legibilidade e capricho; depois decidir se é momento de PT003. Não exigir mais conteúdo sem feedback; preservar escopo.
+
+CI run 46796334812: Node aprovado; Chromium bloqueado por Ubuntu 26.04 incompatível; workflow agora usa Ubuntu 24.04. Nova execução a confirmar. 35 verificações em results.json.
