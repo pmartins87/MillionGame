@@ -28,7 +28,13 @@ O proprietário confirmou que conseguiu jogar no Pages, mas rejeitou a experiên
 ## Desenvolvimento atual: C002 A2
 [A2](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a2) na branch experimental. A1 passou QA real desktop/mobile; imagens inspecionadas. A2 traz balanceamento conservador, ordem persistente, alcance, causa de dano, cenário/silhuetas refinados e música opcional. 39 verificações simuladas aprovadas, 253/672 trajetórias vitoriosas; CI A2 pendente na consulta inicial. Sem publicação nem validação humana.
 
+## Sessão exploratória A2 — PT003
+A2 passou QA real desktop/mobile (run 46798930797). D012: artefato de teste enviado ao Pages em https://pmartins87.github.io/MillionGame/caravana/a2/ (endereço de destino; HTTP ainda não confirmado pelo agente). Pista preservado. Aguardando feedback humano, sem aprovação G1b.
+
 ## Próxima ação (atual)
+Abrir A2 no navegador, confirmar acesso e jogar uma expedição sem explicação oral; registrar feedback PT003 e decidir ajustes com evidência. Ver DEPLOYMENT e PLAYTESTS.
+
+### Histórico da verificação A2
 Verificar CI A2 (run 46798930797; anterior cancelado por concorrência), revisar capturas e áudio; se estável, priorizar sessão exploratória curta antes de expandir escopo. G1b formal ainda pendente. Não publicar sem decisão registrada.
 
 ### Histórico A1
