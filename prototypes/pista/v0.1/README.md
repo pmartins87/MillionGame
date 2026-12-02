@@ -21,3 +21,6 @@ Se turno/pontos estiverem vazios e nenhuma aeronave aparecer, scripts provavelme
 
 ## Publicação autorizada (01/12/2026)
 Branch gh-pages preparada com HTML idêntico e .nojekyll. Ativação pelo proprietário e validação do endereço pendentes: https://pmartins87.github.io/MillionGame/. Consultar [procedimento e critérios](../../../docs/DEPLOYMENT.md). Até validação, utilizar o método local acima.
+
+## Pages ativado
+A captura fornecida pelo proprietário confirma publicação no endereço https://pmartins87.github.io/MillionGame/. Abra-o diretamente em Chrome/Edge/Safari, fora de visualizadores de arquivos. Confirme os indicadores e clique/toque em uma aeronave. Verificação independente do endpoint pelo agente bloqueada por ambiente de rede; não há confirmação de interação online ainda. Ver [DEPLOYMENT.md](../../../docs/DEPLOYMENT.md) para teste e evidências.
