@@ -19,3 +19,6 @@ Vídeo citado na pesquisa inicial: https://www.youtube.com/watch?v=6xzmDZ56pDE (
 - https://partner.steamgames.com/doc/gettingstarted/appfee
 - https://partner.steamgames.com/doc/gettingstarted/contentsurvey
 Hipótese: demo, trailer e divulgação direcionada a criadores; medir wishlists, conversões, origem quando disponível e custo de aquisição. Não inferir canal causal sem dados. Taxa Steam Direct de referência US$ 100, verificar antes de pagar. Registrar origem/licença de assets e uso de IA, conferir regras vigentes.
+
+## Revisão da referência após PT002
+Slotbound combina sorte 3x3, construção de exército, absorção de unidades, ondas, Imprints, itens e Cores. Fontes: https://store.steampowered.com/app/4459590/Slotbound/ ; https://store.steampowered.com/app/4906570/ ; https://www.youtube.com/watch?v=6xzmDZ56pDE . Leitura de descrições e materiais textuais, não sessão prática do jogo. Aprendizado proposto: progressão visível, sinergias, escolhas que transformam entidades e batalhas legíveis, em vez de pontuação abstrata. Não prova causalidade comercial. C002 deve pesquisar concorrentes específicos antes de produção.
