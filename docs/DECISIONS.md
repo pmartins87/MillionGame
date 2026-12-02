@@ -30,3 +30,6 @@ Status: aprovado pelo proprietário em 30/11/2026. Repositório MillionGame é a
 
 ## D007 — Hospedagem de playtests em branch dedicada
 01/12/2026. Proprietário autorizou expressamente publicação do protótipo no GitHub Pages. Branch gh-pages criada com árvore contendo somente index.html e .nojekyll; blob original preservado, main não mesclada. Configurar deploy a partir da raiz da branch, sem alterar visibilidade ou assumir custos. Integração sem operação Pages; ativação manual pendente. URL prevista não acessível na tentativa de verificação, status HTTP e interação não confirmados. Ver [DEPLOYMENT.md](DEPLOYMENT.md). Validar HTTPS e interação antes de PT002; não consumir rodada de ajuste de mecânica.
+
+### D007 — ativação confirmada pelo proprietário
+Captura da interface Settings > Pages confirma site publicado no endereço previsto, gh-pages / (root) e HTTPS. Não alterar configuração nem código. Verificação independente bloqueada por restrições de acesso externo (web inacessível, curl DNS, Chromium ERR_BLOCKED_BY_ADMINISTRATOR); não afirmar que os botões funcionam online antes de observação. Próximo passo: teste de abertura/interação pelo proprietário e smoke test HTTPS em ambiente com acesso. G1 não liberado automaticamente pela publicação.
