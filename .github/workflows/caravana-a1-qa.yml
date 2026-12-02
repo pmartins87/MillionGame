@@ -1,0 +1,36 @@
+name: Caravana A1 QA
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'prototypes/caravana/a1/**'
+      - '.github/workflows/caravana-a1-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Logic and campaign enumeration
+        run: node prototypes/caravana/a1/test.cjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser dependencies
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Desktop and mobile browser QA
+        env:
+          QA_OUTPUT: qa-output
+        run: python prototypes/caravana/a1/browser-a1.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: caravana-a1-qa
+          path: qa-output/
+          if-no-files-found: warn
+          retention-days: 7
