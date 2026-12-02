@@ -19,7 +19,13 @@ Branch [gh-pages](https://github.com/pmartins87/MillionGame/tree/gh-pages) prepa
 ## Estado atual após PT002
 O proprietário confirmou que conseguiu jogar no Pages, mas rejeitou a experiência como estática, repetitiva e pouco clara. G1 do Pista não aprovado. Recomenda-se preservar o protótipo como experimento histórico e avaliar [C002 — RPG tático roguelite 2D](docs/concepts/C002-RPG-CARAVANA.md), ainda proposta, com foco em capricho e coerência sistêmica. Nenhuma nova versão ou produto aprovado. Ver D008 e PT002.
 
+## Desenvolvimento atual: C002 A0
+[RPG experimental A0](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a0) na branch `experiment/caravana`. HTML/Canvas autocontido, três encontros, interações ambientais, progressão, 19 verificações automatizadas de lógica e callbacks simulados. Não aprovado para playtest; QA real e qualidade artística pendentes. Pista permanece na raiz do Pages. Consulte D009, T002, ROADMAP e README do A0.
+
 ## Próxima ação (atual)
+Executar QA real, revisar ritmo e direção artística, completar gate de experiência G1b antes de PT003. Não publicar A0 nem iniciar produção comercial.
+
+### Histórico da proposta C002
 Decidir proposta C002, pesquisar diferenciação e especificar recorte/qualidade mínima de experiência. Não avançar produção nem alterar a publicação Pista antes dessa decisão. Smoke test HTTPS independente permanece pendente; interação humana confirmada.
 
 ### Histórico do próximo passo anterior
