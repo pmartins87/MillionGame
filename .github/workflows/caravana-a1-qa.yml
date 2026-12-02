@@ -1,11 +1,14 @@
-name: Caravana A1 QA
+name: Caravana A2 QA
 on:
   pull_request:
     branches: [main]
     paths:
-      - 'prototypes/caravana/a1/**'
-      - '.github/workflows/caravana-a1-qa.yml'
+      - 'prototypes/caravana/a2/**'
+      - '.github/workflows/caravana-a2-qa.yml'
   workflow_dispatch:
+concurrency:
+  group: caravana-qa-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -15,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Logic and campaign enumeration
-        run: node prototypes/caravana/a1/test.cjs
+        run: node prototypes/caravana/a2/test.cjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -26,11 +29,16 @@ jobs:
       - name: Desktop and mobile browser QA
         env:
           QA_OUTPUT: qa-output
-        run: python prototypes/caravana/a1/browser-a1.py
+        run: python prototypes/caravana/a2/browser-a2.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: caravana-a1-qa
-          path: qa-output/
+          name: caravana-a2-qa
+          path: |
+            qa-output/
+            prototypes/caravana/a2/index.html
+            prototypes/caravana/a2/engine.js
+            prototypes/caravana/a2/test.cjs
+            prototypes/caravana/a2/browser-a2.py
           if-no-files-found: warn
           retention-days: 7
