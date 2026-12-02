@@ -1,0 +1,163 @@
+{
+  "htmlBlob": "3998cd0aa07929d510018dfad0b4fff2670ae485",
+  "engineBlob": "859d2fd19fe4841c178d20873b5c57d7d14dd462",
+  "method": "remote content verified equal; JS sandbox, simulated DOM/Canvas; not browser",
+  "tests": [
+    "embedded engine",
+    "syntax",
+    "determinism",
+    "shield intercept",
+    "shield cooldown",
+    "wall blocks",
+    "oil duration",
+    "oil ignition",
+    "friendly fire",
+    "fire cause recorded",
+    "one command",
+    "command hold",
+    "hold movement for 2 seconds",
+    "occupied tile",
+    "no enemy side",
+    "integer grid",
+    "partial recovery",
+    "treatment without resurrection",
+    "equipment exact",
+    "ward direct damage",
+    "route changes enemies and terrain",
+    "both first routes have winning paths",
+    "both first routes have losing paths",
+    "camp",
+    "role inspection",
+    "ruins preview",
+    "road preview and stable roster",
+    "oil UI",
+    "start UI",
+    "pause UI",
+    "first victory UI",
+    "rest available and ward not on road",
+    "reward and injury shown",
+    "second victory UI",
+    "boss locks route",
+    "final UI",
+    "reset UI",
+    "ruins reward UI",
+    "ward persists UI"
+  ],
+  "stats": {
+    "road": {
+      "terminal": 246,
+      "wins": 92,
+      "battles": 300,
+      "min": 7.5,
+      "max": 37.9,
+      "example": {
+        "formation": 0,
+        "oil": false,
+        "trace": [
+          {
+            "route": "road",
+            "stage": 0,
+            "gear": [],
+            "rest": false,
+            "result": "win",
+            "time": 7.5,
+            "hp": [
+              68,
+              65,
+              68
+            ]
+          },
+          {
+            "route": "road",
+            "stage": 1,
+            "gear": [
+              "mail"
+            ],
+            "rest": false,
+            "result": "win",
+            "time": 11.3,
+            "hp": [
+              45,
+              85,
+              88
+            ]
+          },
+          {
+            "route": "road",
+            "stage": 2,
+            "gear": [
+              "mail",
+              "steel"
+            ],
+            "rest": false,
+            "result": "win",
+            "time": 19.5,
+            "hp": [
+              0,
+              39,
+              88
+            ]
+          }
+        ]
+      }
+    },
+    "ruins": {
+      "terminal": 426,
+      "wins": 161,
+      "battles": 516,
+      "min": 8.1,
+      "max": 37.9,
+      "example": {
+        "formation": 0,
+        "oil": false,
+        "trace": [
+          {
+            "route": "ruins",
+            "stage": 0,
+            "gear": [],
+            "rest": false,
+            "result": "win",
+            "time": 11,
+            "hp": [
+              53,
+              65,
+              48
+            ]
+          },
+          {
+            "route": "road",
+            "stage": 1,
+            "gear": [
+              "mail"
+            ],
+            "rest": false,
+            "result": "win",
+            "time": 11.3,
+            "hp": [
+              45,
+              85,
+              88
+            ]
+          },
+          {
+            "route": "road",
+            "stage": 2,
+            "gear": [
+              "mail",
+              "steel"
+            ],
+            "rest": false,
+            "result": "win",
+            "time": 19.5,
+            "hp": [
+              0,
+              39,
+              88
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "final": "A caravana chegou ao destino"
+}
