@@ -14,6 +14,9 @@ Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internaciona
 | 6 — Lançamento | Pendente | Build, QA, página, distribuição, acompanhamento de vendas, devoluções e feedback. |
 
 ## Próxima ação concreta (atual)
+C002 A1 implementado na branch experiment/caravana ([código](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a1)), PR #1 rascunho, D010/T003. 34 verificações simuladas, 573 trajetórias, 58 vitórias. Rotas, cura parcial/tratamento, perdas permanentes, equipamento exclusivo, ritmo/feedback visual implementados. Gate G1b não aprovado: QA real via Actions preparado, consulta inicial sem run; revisão visual e áudio, balanceamento, recrutamento e variedade ainda pendentes. Próxima ação: consultar workflow do PR #1, inspecionar evidências de desktop/mobile, corrigir falhas, ajustar dificuldade/legibilidade e avaliar checklist de experiência; priorizar feedback real antes de ampliar escopo. Pista e Pages preservados. G2–G6 inalterados. Nenhuma nova despesa contratada.
+
+### Histórico A0
 C002 A0 em desenvolvimento experimental na branch experiment/caravana ([código](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a0)). D009: direção experimental adotada, pesquisa exploratória e especificação A0 concluídas. 19 verificações de lógica/callbacks passaram; browser real e arte/áudio não validados, batalhas curtas. Prioridade: executar browser-a0.py em ambiente com acesso, inspecionar screenshots e animações, ajustar ritmo e introduzir escolhas de rota/equipamento e consequências persistentes dentro do escopo. Checklist G1b antes de PT003; não publicar A0 nem solicitar novo playtest prematuro. Pista histórico preservado; gates G2–G6 inalterados. Sem despesas.
 
 ### Histórico C002 (proposta)
@@ -36,7 +39,9 @@ PT001: interface visível, botões inoperantes; comportamento semelhante reprodu
 - [x] Registrar rejeição qualitativa PT002 e propor C002.
 - [x] Direção C002 experimental, pesquisa e especificação A0.
 - [x] Motor e interface A0; testes de lógica/callbacks simulados.
-- [ ] QA em navegador real e revisão artística/sonora; ajustar ritmo e decisões; cumprir G1b antes de PT003.
+- [x] A1: rotas, saúde persistente, escolhas de recompensa, ritmo e efeitos; testes simulados.
+- [x] Preparar QA Chromium via workflow de PR e teste reproduzível.
+- [ ] Obter resultado real do browser e revisar screenshots/áudio, balanceamento e checklist G1b antes de PT003.
 - Registrar feedback por versão, sem induzir respostas.
 - Comparar conceitos alternativos caso G1/G2 não passe.
 - Investigar licenças, localização, acessibilidade e requisitos Steam no gate pertinente.
