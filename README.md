@@ -22,7 +22,13 @@ O proprietário confirmou que conseguiu jogar no Pages, mas rejeitou a experiên
 ## Desenvolvimento atual: C002 A0
 [RPG experimental A0](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a0) na branch `experiment/caravana`. HTML/Canvas autocontido, três encontros, interações ambientais, progressão, 19 verificações automatizadas de lógica e callbacks simulados. Não aprovado para playtest; QA real e qualidade artística pendentes. Pista permanece na raiz do Pages. Consulte D009, T002, ROADMAP e README do A0.
 
+## Desenvolvimento atual: C002 A1
+[RPG A1](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a1) na branch experimental; [PR #1 em rascunho](https://github.com/pmartins87/MillionGame/pull/1). Rotas, perdas permanentes, tratamento, equipamentos, ritmo/feedback refinados. 34 verificações simuladas, 58 vitórias em 573 trajetórias exploradas; não é taxa humana. QA real por workflow preparado; resultado não confirmado. Sem publicação, sem aprovação de produto.
+
 ## Próxima ação (atual)
+Consultar CI do PR #1, revisar evidências reais de navegador, dificuldade e qualidade audiovisual; cumprir G1b antes de PT003. Não publicar nem mesclar enquanto pendente.
+
+### Histórico A0
 Executar QA real, revisar ritmo e direção artística, completar gate de experiência G1b antes de PT003. Não publicar A0 nem iniciar produção comercial.
 
 ### Histórico da proposta C002
