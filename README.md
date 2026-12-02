@@ -16,7 +16,13 @@ Fase 1: validação de mecânica. Projeto Pista é o primeiro conceito experimen
 ## Hospedagem de playtests
 Branch [gh-pages](https://github.com/pmartins87/MillionGame/tree/gh-pages) preparada; ativação e publicação confirmadas pela captura de Settings > Pages fornecida pelo proprietário. Verificação independente de HTTP e interação online bloqueada pelo ambiente de teste. URL publicada: https://pmartins87.github.io/MillionGame/. Ver [DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
-## Próxima ação
+## Estado atual após PT002
+O proprietário confirmou que conseguiu jogar no Pages, mas rejeitou a experiência como estática, repetitiva e pouco clara. G1 do Pista não aprovado. Recomenda-se preservar o protótipo como experimento histórico e avaliar [C002 — RPG tático roguelite 2D](docs/concepts/C002-RPG-CARAVANA.md), ainda proposta, com foco em capricho e coerência sistêmica. Nenhuma nova versão ou produto aprovado. Ver D008 e PT002.
+
+## Próxima ação (atual)
+Decidir proposta C002, pesquisar diferenciação e especificar recorte/qualidade mínima de experiência. Não avançar produção nem alterar a publicação Pista antes dessa decisão. Smoke test HTTPS independente permanece pendente; interação humana confirmada.
+
+### Histórico do próximo passo anterior
 Confirmar abertura e interação do site publicado no navegador do proprietário; registrar HTTP/identidade do HTML e smoke test HTTPS quando houver ambiente com acesso externo (ver [instruções](prototypes/pista/v0.1/README.md)); repetir três partidas humanas como PT002, registrar feedback e decidir se há evidência para uma rodada de melhorias ou testes externos. Não iniciar produção final antes dos gates.
 
 ## Fonte de verdade
