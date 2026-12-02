@@ -18,3 +18,6 @@ PT001 falhou antes de jogar; causa ainda não identificada. Nenhuma hospedagem p
 
 ## Botões visíveis sem resposta (PT001)
 Se turno/pontos estiverem vazios e nenhuma aeronave aparecer, scripts provavelmente não foram executados. Se turno e fila estiverem preenchidos, JavaScript iniciou; informar se alguma aeronave, avançar ou reiniciar responde. Evite prévia HTML dentro de aplicativos. Usar PC com navegador real é o caminho imediato. Para futuros playtests no celular, recomenda-se publicar apenas o artefato em branch dedicada de GitHub Pages, mediante autorização, e confirmar URL HTTPS e interação real antes de divulgar. Não habilitado nesta etapa. Documentação oficial: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+## Publicação autorizada (01/12/2026)
+Branch gh-pages preparada com HTML idêntico e .nojekyll. Ativação pelo proprietário e validação do endereço pendentes: https://pmartins87.github.io/MillionGame/. Consultar [procedimento e critérios](../../../docs/DEPLOYMENT.md). Até validação, utilizar o método local acima.
