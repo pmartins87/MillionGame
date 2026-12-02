@@ -36,3 +36,6 @@ Direção aceita para experimento reversível a partir do pedido de continuidade
 
 ## Continuidade — D010 / A1
 [Implementação e testes A1](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a1) e C002-A1-SPEC.md na branch experimental. Rotas, saúde persistente, baixas permanentes, recompensa de tratamento e melhorias implementadas; apresentação refinada. T003 indica dificuldade elevada em trajetórias exploradas; sem teste humano. PR #1 rascunho com QA real preparado, não confirmado. A1 não liberado para PT003 nem publicação. Próxima ação conforme ROADMAP.
+
+## Continuidade — D011 / A2
+[A2](https://github.com/pmartins87/MillionGame/tree/experiment/caravana/prototypes/caravana/a2) preserva A0/A1. QA real A1 aprovado em dois viewports; screenshots revisados. Ajuste conservador de dano, ordem de 2,5s, alcance/cronômetros, causa do fogo, arte procedural e motivo musical original. T004: 39 verificações, 253/672 trajetórias, sem validade de diversão. CI A2 em andamento na consulta inicial. Após confirmação técnica e revisão de capturas, priorizar sessão exploratória com proprietário sem declarar G1b concluído. Recrutamento, duração e variedade pendentes. Ver D011 e ROADMAP.
