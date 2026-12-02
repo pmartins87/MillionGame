@@ -21,3 +21,6 @@ Referência oficial: https://docs.github.com/en/pages/getting-started-with-githu
 
 ## Publicações futuras
 Manter código e documentação em main. Copiar apenas artefato aprovado para raiz de gh-pages (index.html e .nojekyll), com commit que cite versão/hash canônico. Nunca mesclar main diretamente em gh-pages. Conferir árvore, identidade do blob, implantação e validação HTTPS; registrar resultados em main. Se necessário, voltar ao artefato anterior com novo commit. Não mudar visibilidade, incluir dados pessoais/segredos ou habilitar custos sem autorização. A página é pública; não é lançamento comercial.
+
+## Atualização após PT002
+O proprietário confirmou que conseguiu jogar pelo Pages. Acesso/interação humana confirmados por relato; sem medição independente de HTTP, bytes servidos ou smoke test HTTPS. O feedback qualitativo foi negativo quanto à experiência Pista, não quanto à hospedagem. Preservar publicação atual até aprovação e validação de eventual novo conceito. Ver PLAYTESTS e D008.
