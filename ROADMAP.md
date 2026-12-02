@@ -13,7 +13,10 @@ Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internaciona
 | 5 / G5 — Produção | Pendente | Evidência de interesse, viabilidade e orçamento aprovado; testes, balanceamento, acessibilidade, localização, revisão de licenças e IA. |
 | 6 — Lançamento | Pendente | Build, QA, página, distribuição, acompanhamento de vendas, devoluções e feedback. |
 
-## Próxima ação concreta
+## Próxima ação concreta (atual; substitui o próximo passo histórico abaixo)
+PT002 confirmou acesso humano e trouxe rejeição qualitativa da experiência Pista. G1 não aprovado. Prioridade: aprovar ou revisar proposta [C002 — RPG tático roguelite](docs/concepts/C002-RPG-CARAVANA.md), pesquisar diferenciação e especificar recorte com checklist de experiência antes de implementar. Não investir em Pista nem substituir site enquanto decisão pendente. Manter metas G2 e fases comerciais; gate G1b proposto no C002. Validação HTTP/bytes e smoke test independente continuam pendentes, não impedem reconhecer interação humana confirmada. Sem novas despesas.
+
+### Histórico da próxima ação anterior
 T001 concluído: testes de lógica reproduzíveis e smoke test Chromium em três viewports aprovados; ver PLAYTESTS e tests/. PT001 (01/12): proprietário não conseguiu jogar; notas inválidas para avaliar mecânica. Publicação autorizada em 01/12: branch gh-pages preparada com artefato idêntico. Ativação confirmada pela captura do proprietário. Próximo passo: confirmar abertura e interação do endereço publicado em navegador real; registrar HTTP/identidade do HTML e smoke test HTTPS em ambiente com acesso externo; depois três partidas humanas (PT002). Ver [DEPLOYMENT.md](docs/DEPLOYMENT.md). Ver [instruções de execução](prototypes/pista/v0.1/README.md). Observar esperas forçadas, clareza, decisões e vontade de repetir; só então decidir ajustes e teste externo.
 
 ## Bloqueios
@@ -25,7 +28,10 @@ PT001: interface visível, botões inoperantes; comportamento semelhante reprodu
 - [x] Registrar PT001 bruto e classificação de validade, sem confundir acesso com diversão.
 - [x] Obter autorização e preparar branch gh-pages com artefato isolado.
 - [x] Ativar Pages na interface do proprietário (captura confirma publicação, gh-pages / root e HTTPS).
-- [ ] Executar smoke test HTTPS em ambiente com acesso externo e confirmar interação no dispositivo do jogador.
+- [x] Confirmar interação humana pelo Pages (PT002).
+- [ ] Executar smoke test HTTPS independente em ambiente com acesso externo.
+- [x] Registrar rejeição qualitativa PT002 e propor C002.
+- [ ] Decidir direção C002 e especificação de experiência antes de programar.
 - Registrar feedback por versão, sem induzir respostas.
 - Comparar conceitos alternativos caso G1/G2 não passe.
 - Investigar licenças, localização, acessibilidade e requisitos Steam no gate pertinente.
