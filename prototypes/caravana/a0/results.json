@@ -1,34 +1,29 @@
 {
-  "method": "engine function executed directly in JS sandbox, deterministic scenarios",
-  "passed": [
-    "determinism",
-    "shield intercept",
-    "shield cooldown",
-    "wall blocks",
-    "oil ignition",
-    "friendly fire",
-    "one command",
-    "occupied tile",
-    "no placement on enemy side"
-  ],
-  "outcomes": [
-    {
-      "stage": 0,
-      "result": "win",
-      "seconds": 3.6,
-      "allies": 3
-    },
-    {
-      "stage": 1,
-      "result": "win",
-      "seconds": 4.2,
-      "allies": 3
-    },
-    {
-      "stage": 2,
-      "result": "win",
-      "seconds": 9.200000000000001,
-      "allies": 2
-    }
-  ]
+  "engineAndUi": {
+    "tests": [
+      "determinism",
+      "shield intercept",
+      "shield cooldown",
+      "wall blocks",
+      "oil ignition",
+      "friendly fire",
+      "one command",
+      "occupied tile",
+      "no enemy side placement",
+      "initial camp",
+      "oil UI",
+      "start UI",
+      "pause UI",
+      "battle 1 end UI",
+      "reward carries",
+      "battle 2 end UI",
+      "stage 3",
+      "final result UI",
+      "reset UI"
+    ],
+    "final": "A caravana chegou ao destino"
+  },
+  "method": "exact HTML remote fetched; new Function in JS sandbox; simulated DOM and canvas callbacks, no actual visual rendering",
+  "browser": "not run: DNS failure fetching public raw GitHub in runtime",
+  "htmlBlob": "e27b4187774899183b0e73daeecc7303e31b3915"
 }
