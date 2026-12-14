@@ -14,7 +14,7 @@
  function buy(s,o,i){if(s.done||s.gold<3||!Number.isInteger(o)||!Number.isInteger(i)||i<0||i>2||o<0||o>2||s.offers[o]==null)return false;let id=s.offers[o],old=s.team[i];if(old&&old.id===id&&old.level===3)return false;s.team[i]={id,level:old&&old.id===id?old.level+1:1};s.gold-=3;s.offers[o]=null;return true}
  function reroll(s){if(s.done||s.gold<1)return false;s.gold--;s.roll++;s.offers=shop(s);return true}
  function swap(s,a,b){if(s.done||![a,b].every(i=>Number.isInteger(i)&&i>=0&&i<=2))return false;[s.team[a],s.team[b]]=[s.team[b],s.team[a]];return true}
- function enemy(w,seed){let r=rng((seed+Math.imul(w,77317))>>>0);let e=Array.from({length:3},(_,i)=>({id:Math.floor(r()*3),hp:5+w*2+Math.floor(r()*3)+(w===8?3:0),atk:1+Math.floor(w*.57)+Math.floor(r()*2),name:["Vulto","Espinho","Fera"][Math.floor(r()*3)]}));if(w<=2)e[2]=null;if(w===1)e[0]=null;return e}
+ function enemy(w,seed){let r=rng((seed+Math.imul(w,77317))>>>0);let e=Array.from({length:3},(_,i)=>({id:Math.floor(r()*3),hp:5+w*3+Math.floor(r()*3)+(w===8?3:0),atk:1+Math.floor(w*.85)+Math.floor(r()*2),name:["Vulto","Espinho","Fera"][Math.floor(r()*3)]}));if(w<=2)e[2]=null;if(w===1)e[0]=null;return e}
  function battle(s){
   const a=s.team.map((u,i)=>u?{...u,hp:units[u.id].hp+(u.level-1)*4,atk:units[u.id].atk+(u.level-1)*2,first:true,guard:u.id===0?2+u.level-1:0}:null);
   const b=enemy(s.wave,s.seed).map(u=>u?{...u}:null),events=[];
@@ -51,8 +51,8 @@
   let team=fighting&&frame?frame.a:s.team;
   $("team").innerHTML=team.map((u,i)=>{if(!u)return '<button class="fighter empty '+(move===i?"chosen":"")+'" data-slot="'+i+'" '+(fighting?"disabled":"")+'>＋<small>Posição '+(i+1)+'</small></button>';let d=E.units[u.id],hp=fighting?u.hp:d.hp+(u.level-1)*4,atk=fighting?u.atk:d.atk+(u.level-1)*2;return '<button class="fighter ally '+(u.hp===0?"dead ":"")+(move===i?"chosen ":"")+(frame?.hit?.side==="a"&&frame.hit.i===i?"impact":"")+'" data-slot="'+i+'" '+(fighting?"disabled":"")+'>'+art(u)+'<strong>'+d.name+'</strong><span>⚔ '+atk+' · ♥ '+hp+'</span><small>NV '+u.level+'</small><div class="health"><i style="width:'+100*hp/(u.max||hp||1)+'%"></i></div></button>'}).join("");
   $("offers").innerHTML=s.offers.map((id,i)=>{if(id===null)return '<button class="offer sold" disabled>Vendido</button>';let d=E.units[id];return '<button class="offer '+(selected===i?"chosen":"")+'" data-offer="'+i+'" '+(phase!=="shop"?"disabled":"")+'>'+art(d)+'<b>'+d.name+'</b><span>⚔ '+d.atk+' · ♥ '+d.hp+'</span><small>'+d.desc+'</small><em>3 moedas</em></button>'}).join("");
-  $("shopPanel").hidden=phase!=="shop";$("reroll").disabled=phase!=="shop"||s.gold<1;$("fight").disabled=phase==="battle"||(phase==="shop"&&!s.team.some(Boolean));
-  $("fight").textContent=phase==="result"?(s.hearts-(roundResult?0:1)<=0||s.wave===8?"Ver resultado":"Próxima onda"):phase==="battle"?"Combate em curso…":"Defender o bastião →";
+  $("shopPanel").hidden=phase!=="shop";$("reroll").disabled=phase!=="shop"||s.gold<1;$("fight").disabled=phase==="battle"||phase==="end"||(phase==="shop"&&!s.team.some(Boolean));
+  $("fight").textContent=phase==="result"?(s.hearts-(roundResult?0:1)<=0||s.wave===8?"Ver resultado":"Próxima onda"):phase==="battle"?"Combate em curso…":phase==="end"?"Expedição encerrada":"Defender o bastião →";
   $("speed").textContent=speed===1?"1×":"2×";$("audio").textContent=muted?"Som: off":"Som: on";
  }
  function clickSlot(i){if(phase!=="shop")return;if(selected>=0){if(E.buy(s,selected,i)){sound("buy");selected=-1;move=-1;notice("Guardião preparado!")}else notice("Sem moedas, oferta indisponível ou nível máximo.");render();return}if(move>=0){E.swap(s,move,i);move=-1;notice("Formação reorganizada.");render();return}if(s.team[i]){move=i;notice("Toque em outra posição para trocar.");render()}else notice("Escolha um guardião na loja primeiro.")}
