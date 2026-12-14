@@ -1,0 +1,27 @@
+name: Last Lighthouse A1 visual QA
+on:
+  push:
+    branches: [experiment/runebastion]
+    paths:
+      - 'prototypes/runebastion/a1/**'
+      - '.github/workflows/runebastion-a1-qa.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.51.0
+      - run: playwright install --with-deps chromium
+      - run: python prototypes/runebastion/a1/browser-qa.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: runebastion-a1-browser-qa
+          path: prototypes/runebastion/a1/qa/
+          retention-days: 7
