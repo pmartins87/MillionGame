@@ -14,7 +14,7 @@ Objetivo: maximizar lucro líquido por tempo e capital, com desenvolvimento assi
 | M5 — Lançamento | Revisão de política, privacidade, licenças, anúncios e compras; publicação apenas com autorização; medir lucro e manutenção. |
 | M6 — Expansão | Avaliar portfólio e Steam a partir de resultados, não assumir portabilidade automática. |
 
-**Próxima ação vigente:** pesquisa comercial M0. Não instalar skills, contratar serviços, iniciar produção ou publicar nesta etapa. Caravana A2/PT003 em pausa, preservado; gates históricos abaixo não são tarefas ativas.
+**Próxima ação vigente:** playtest A0 (D014), QA real e feedback. M0/M1 pendentes; não contratar serviços, iniciar produção ou publicar comercialmente. Caravana A2/PT003 em pausa, preservado; gates históricos abaixo não são tarefas ativas.
 
 ## Roadmap histórico PC/Steam (pausado)
 Objetivo anterior: validar um jogo independente 2D, single-player, PC/Steam, internacional, com desenvolvimento assistido por IA. Preço hipotético US$ 9,99; orçamento de validação inicial R$ 0; sem compromisso financeiro.
@@ -71,3 +71,6 @@ PT001: interface visível, botões inoperantes; comportamento semelhante reprodu
 - Registrar feedback por versão, sem induzir respostas.
 - Comparar conceitos alternativos caso G1/G2 não passe.
 - Investigar licenças, localização, acessibilidade e requisitos Steam no gate pertinente.
+
+## D014 — experimento antecipado
+14/12/2026 — D014: proprietário pediu usar skills e criar jogo imediatamente; autorizado experimento reversível antes de M0/M1 completos, não produção comercial. Bastião das Runas A0: autobattler de defesa 3 posições, 6 guardiões, 8 ondas, 3 vidas, loja/upgrade/posicionamento, feedback animado e som opcional. HTML/JS mobile-first, sem dependências, APK/AAB não gerado. Skills upstream lidas e aplicadas parcialmente, sem instalação ou execução de scripts terceiros. Branch experiment/runebastion; [brief](https://github.com/pmartins87/MillionGame/blob/experiment/runebastion/prototypes/runebastion/a0/BRIEF.md), [resultados](https://github.com/pmartins87/MillionGame/blob/experiment/runebastion/prototypes/runebastion/a0/results.json). Baseline 400/400 clear política upgrade; ajuste HP inimigo 2→3 por onda e ataque .57→.85; 1200 sessões (340/400 upgrade, 295/400 first, 4/400 random completaram com vida); 17825 asserções, DOM simulado, sem QA navegador real. Não são taxas humanas. A0 blob 7db0915b237f9006225b8eb4c17f9de228089fb4, cópia idêntica em gh-pages commit fe758f2d76438e93fce4362a39504037b2e5b287, URL https://pmartins87.github.io/MillionGame/runebastion/a0/; deploy/HTTP e interação física ainda não confirmados. Raiz e Caravana preservados. Próxima ação: testar em Chrome Android, feedback humano e QA real; no máximo duas retunagens antes de reavaliar. M0/M1 continuam pendentes antes de investimento e produção. Sem gastos, ads, coleta de dados ou lançamento Google Play.
