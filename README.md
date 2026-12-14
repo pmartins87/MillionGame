@@ -1,6 +1,9 @@
 # Million Game
 
-Projeto independente de desenvolvimento comercial de jogos para PC/Steam, assistido por IA. Nome do repositório não implica nome comercial definitivo nem promessa de faturamento.
+Projeto independente de desenvolvimento comercial de jogos assistido por IA, com Android como plataforma prioritária e Steam como expansão posterior. Nome do repositório não implica nome comercial definitivo nem promessa de faturamento.
+
+## Prioridade vigente — 14/12/2026
+D013: Android primeiro, foco em lucro líquido por tempo e capital. Próxima ação: pesquisa comercial M0 em [ROADMAP.md](ROADMAP.md). Caravana A2/PT003 em pausa; nenhuma aprovação de produto, gasto ou publicação comercial. Histórico PC/Steam abaixo preservado.
 
 ## Comece aqui
 1. Leia [AGENTS.md](AGENTS.md) — regras obrigatórias de continuidade.
@@ -31,7 +34,7 @@ O proprietário confirmou que conseguiu jogar no Pages, mas rejeitou a experiên
 ## Sessão exploratória A2 — PT003
 A2 passou QA real desktop/mobile (run 46798930797). D012: artefato de teste enviado ao Pages em https://pmartins87.github.io/MillionGame/caravana/a2/ (endereço de destino; HTTP ainda não confirmado pelo agente). Pista preservado. Aguardando feedback humano, sem aprovação G1b.
 
-## Próxima ação (atual)
+## Próxima ação histórica (pausada)
 Abrir A2 no navegador, confirmar acesso e jogar uma expedição sem explicação oral; registrar feedback PT003 e decidir ajustes com evidência. Ver DEPLOYMENT e PLAYTESTS.
 
 ### Histórico da verificação A2
