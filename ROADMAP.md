@@ -1,7 +1,23 @@
 # Roadmap vivo — v0.1
-Atualizado: 01/12/2026. Estado: hipótese, não produto aprovado.
+Atualizado: 14/12/2026. Estado: pesquisa Android, nenhum produto aprovado.
 
-Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internacional, com desenvolvimento assistido por IA. Preço hipotético US$ 9,99; orçamento de validação inicial R$ 0; sem compromisso financeiro.
+## Prioridade vigente — D013 (Android primeiro)
+Objetivo: maximizar lucro líquido por tempo e capital, com desenvolvimento assistido por IA; Steam como expansão posterior condicionada a evidência. Orçamento adicional ainda não aprovado.
+
+| Gate | Entrega e critério |
+|---|---|
+| M0 — Mercado (atual) | Comparar nichos, concorrentes, demanda, retenção, monetização, aquisição e custo de produção; apresentar ranking e escolher até dois conceitos com hipótese diferenciada. Sem código de produto antes da decisão. |
+| M1 — Viabilidade | Auditar skills, licenças e scripts; comparar engines e comprovar build Android e testes em dispositivo. |
+| M2 — Protótipo | Validar diversão, clareza, repetição e experiência touch com jogadores independentes; até duas revisões por conceito antes de reavaliar. |
+| M3 — Teste fechado | Cumprir requisitos da conta Play Console, testar estabilidade, retenção D1/D7/D30 conforme amostra; medir resultados sem indução. |
+| M4 — Economia unitária | Estimar LTV líquido e CAC com coortes e incerteza; não escalar anúncios sem evidência de margem positiva e orçamento autorizado. |
+| M5 — Lançamento | Revisão de política, privacidade, licenças, anúncios e compras; publicação apenas com autorização; medir lucro e manutenção. |
+| M6 — Expansão | Avaliar portfólio e Steam a partir de resultados, não assumir portabilidade automática. |
+
+**Próxima ação vigente:** pesquisa comercial M0. Não instalar skills, contratar serviços, iniciar produção ou publicar nesta etapa. Caravana A2/PT003 em pausa, preservado; gates históricos abaixo não são tarefas ativas.
+
+## Roadmap histórico PC/Steam (pausado)
+Objetivo anterior: validar um jogo independente 2D, single-player, PC/Steam, internacional, com desenvolvimento assistido por IA. Preço hipotético US$ 9,99; orçamento de validação inicial R$ 0; sem compromisso financeiro.
 
 | Fase | Estado | Entrega e gate |
 |---|---|---|
@@ -13,7 +29,7 @@ Objetivo: validar um jogo independente 2D, single-player, PC/Steam, internaciona
 | 5 / G5 — Produção | Pendente | Evidência de interesse, viabilidade e orçamento aprovado; testes, balanceamento, acessibilidade, localização, revisão de licenças e IA. |
 | 6 — Lançamento | Pendente | Build, QA, página, distribuição, acompanhamento de vendas, devoluções e feedback. |
 
-## Próxima ação concreta (atual)
+## Próxima ação histórica (pausada)
 D012 / DEP003: A2 QA real aprovado, screenshots revisados. Sessão exploratória PT003 liberada; artefato exato enviado para https://pmartins87.github.io/MillionGame/caravana/a2/ em gh-pages, raiz Pista preservada; HTTP ainda não confirmado pelo agente. Próximo: confirmar acesso, jogar uma expedição e registrar feedback humano (clareza, agência, diversão, detalhes, vontade espontânea de repetir). Não acrescentar conteúdo ou rebalancear antes de evidência. Gate G1b formal pendente (arte, áudio auditivo, recrutamento, variedade, duração). G2–G6 intactos.
 
 ### Histórico A2
