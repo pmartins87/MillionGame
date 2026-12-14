@@ -1,0 +1,10 @@
+{
+  "stats": {
+    "runs": 300,
+    "cleared": 300,
+    "wins": 2104,
+    "events": 29659
+  },
+  "method": "300 deterministic heuristic runs; event and HP invariants; JS syntax check. No human playtest.",
+  "art": "original SVG symbols and scenic vector landscape, no external assets"
+}
