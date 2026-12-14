@@ -1,0 +1,13 @@
+{
+  "assertions": 6409,
+  "summary": {
+    "games": 400,
+    "completed": 400,
+    "cleared": 400,
+    "meanWins": 7.9725,
+    "minWins": 7,
+    "maxWins": 8
+  },
+  "method": "JS engine unit checks and 400 seeded heuristic runs; syntax check; exact remote content comparison. Not browser QA, human enjoyment, demand or Android native QA.",
+  "date": "2026-12-14"
+}
