@@ -1,10 +1,25 @@
 {
-  "stats": {
-    "runs": 300,
-    "cleared": 300,
-    "wins": 2104,
-    "events": 29659
+  "out": {
+    "upgrade": {
+      "runs": 300,
+      "cleared": 254,
+      "meanWins": 6.343333333333334,
+      "events": 37633
+    },
+    "random": {
+      "runs": 300,
+      "cleared": 1,
+      "meanWins": 3.243333333333333,
+      "events": 28421
+    }
   },
-  "method": "300 deterministic heuristic runs; event and HP invariants; JS syntax check. No human playtest.",
-  "art": "original SVG symbols and scenic vector landscape, no external assets"
+  "baseline": {
+    "upgrade": {
+      "runs": 300,
+      "cleared": 300,
+      "meanWins": 6.9966666667
+    }
+  },
+  "method": "300 seeds per policy, HP invariants and script syntax. Upgrade policy favors duplicates and blade; random replaces and chooses blessings randomly. Not human rates.",
+  "art": "10 original SVG characters, landscape, four chapter lighting variants; no third-party assets"
 }
