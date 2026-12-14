@@ -75,3 +75,6 @@ A2 QA real aprovado: run 46798930797, job 143180168474, artefato 15565128027; Ch
 
 ## PT003 — sessão exploratória A2 (aguardando participante)
 Jogar uma expedição, preferencialmente desktop, sem explicação externa. Registrar dispositivo, acesso, fase alcançada, compreensão inicial, decisões percebidas, diversão 0–10 (opcional), detalhes positivos/negativos, frustrações e vontade de repetir espontaneamente. Não forçar repetição. Não considerar gate G1b ou teste comercial concluído. Nenhum feedback humano registrado ainda.
+
+## 14/12/2026 — pausa estratégica D013
+Prioridade comercial passa a Android. PT003 permanece sem feedback humano; não classificar como reprovação nem inferir diversão/receita. Nenhum novo teste executado nesta decisão. Preservar evidências anteriores; pesquisa M0 precede novos protótipos.
