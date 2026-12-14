@@ -1,13 +1,43 @@
 {
-  "assertions": 6409,
+  "date": "2026-12-14",
+  "assertions": 17825,
   "summary": {
-    "games": 400,
-    "completed": 400,
-    "cleared": 400,
-    "meanWins": 7.9725,
-    "minWins": 7,
-    "maxWins": 8
+    "upgrade": {
+      "games": 400,
+      "cleared": 340,
+      "meanWins": 6.5625
+    },
+    "first": {
+      "games": 400,
+      "cleared": 295,
+      "meanWins": 6.2825
+    },
+    "random": {
+      "games": 400,
+      "cleared": 4,
+      "meanWins": 3.4475
+    }
   },
-  "method": "JS engine unit checks and 400 seeded heuristic runs; syntax check; exact remote content comparison. Not browser QA, human enjoyment, demand or Android native QA.",
-  "date": "2026-12-14"
+  "baseline": {
+    "upgrade": 400,
+    "first": 398,
+    "random": 170
+  },
+  "sensitivity": [
+    {
+      "hp": 3,
+      "atk": 0.85,
+      "upgrade": 340,
+      "first": 295,
+      "random": 4
+    },
+    {
+      "hp": 4,
+      "atk": 1,
+      "upgrade": 43,
+      "first": 47,
+      "random": 0
+    }
+  ],
+  "method": "400 seeds per policy; same seed deterministic; seeded random replacement comparator; logic checks + simulated DOM UI initialization, recruits, battle, next wave, reset. No actual browser or device testing. Clear = reach wave 8 and finish with at least one life; not necessarily win all waves. Policy upgrade buys upgrades before empty slots; first fills empty slots first. Random fills slots then randomly replaces. No claim of human difficulty."
 }
