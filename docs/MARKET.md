@@ -25,3 +25,10 @@ Slotbound combina sorte 3x3, construção de exército, absorção de unidades, 
 
 ## C002 — concorrência direta, pesquisa exploratória
 Páginas Steam consultadas nesta rodada: The Last Flame https://store.steampowered.com/app/1830970/ (roguelite autobattler e builds); Tales & Tactics https://store.steampowered.com/app/1652250/ (autobattler RPG); Dunebound Tactics https://store.steampowered.com/app/3034660/ (caravana e RPG tático por turnos); This Merchant Life https://store.steampowered.com/app/666730/ (comércio e escolta); Crawl Tactics https://store.steampowered.com/app/1290750/ (tático 2D, mercenários). Slotbound https://store.steampowered.com/app/4459590/ (sorte e autobattler). Não há evidência de nicho desocupado. C002 testa interações ambientais compreensíveis, feedback e composição; verificar se diferencial é percebido por jogadores, não inferir demanda a partir das descrições.
+
+## 14/12/2026 — pesquisa preliminar Android (D013)
+- Google Play, contas pessoais novas: teste fechado com 12 participantes continuamente inscritos por pelo menos 14 dias antes de solicitar acesso à produção; ver https://support.google.com/googleplay/android-developer/answer/14151465 . Verificação de dispositivo real: https://support.google.com/googleplay/android-developer/answer/14316361 . Tipo/status da conta não verificado.
+- Política: https://support.google.com/googleplay/android-developer/answer/18977446 ; conteúdo repetitivo/de baixa qualidade e anúncios disruptivos são riscos de conformidade.
+- Adjust, relatório 2026: https://www.adjust.com/blog/gaming-app-insights-2026/ ; retenção ganha importância frente ao aumento de custos de aquisição.
+- AppsFlyer, monetização 2026: https://www.appsflyer.com/resources/reports/app-marketing-monetization-report/ ; modelos híbridos e concentração inicial da receita publicitária são hipóteses relevantes. Não extrapolar médias de mercado para nossa operação.
+- M0 pendente: amostra de concorrentes, avaliações, diferenciação, benchmarks por gênero/país, aquisição, receita, custo e risco. Nenhum ranking validado, orçamento ou estimativa de lucro aprovado.
